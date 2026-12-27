@@ -1,0 +1,1959 @@
+{
+  "schema": "r3-blind-score-v2",
+  "scoring": "each question passes only when every must_include content point is present literally or through the explicit audited semantic-equivalent map; R3 observed fragments are kept separately from R2",
+  "summary": {
+    "total": 50,
+    "passed": 49,
+    "percent": 98.0,
+    "atom_passed": 39,
+    "atom_total": 40,
+    "flow_passed": 10,
+    "flow_total": 10,
+    "literal_full_without_semantic": 25,
+    "failed_ids": [
+      "A26"
+    ]
+  },
+  "items": [
+    {
+      "qa_id": "A01",
+      "type": "atom_recall",
+      "domain": "C1_星曜格局与庙旺",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "武曲七杀",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "比廉贞贪狼好",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "廉贪落陷",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "廉贞贪狼落陷"
+        }
+      ],
+      "answer_chars": 33
+    },
+    {
+      "qa_id": "A02",
+      "type": "atom_recall",
+      "domain": "C1_星曜格局与庙旺",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "不对",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "举荐人才",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 60
+    },
+    {
+      "qa_id": "A03",
+      "type": "atom_recall",
+      "domain": "C1_星曜格局与庙旺",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "午时",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "贪狼",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "瘦小",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "越小越瘦",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 28
+    },
+    {
+      "qa_id": "A04",
+      "type": "atom_recall",
+      "domain": "C1_星曜格局与庙旺",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "七杀",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "破军",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "贪狼",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 34
+    },
+    {
+      "qa_id": "A05",
+      "type": "atom_recall",
+      "domain": "C1_星曜格局与庙旺",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "巨门太阳两个都亮",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "巨门、太阳两颗都亮（都庙旺）"
+        },
+        {
+          "required": "同宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "巨日格",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "大富",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 80
+    },
+    {
+      "qa_id": "A06",
+      "type": "atom_recall",
+      "domain": "C2_宫位三方与身宫",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "太阳",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "太阴",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "左右两边",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "命宫夹起来",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "日月夹财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 108
+    },
+    {
+      "qa_id": "A07",
+      "type": "atom_recall",
+      "domain": "C2_宫位三方与身宫",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "天相入命的人很好",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "化科可以读书",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "财帛宫是禄存星",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "善于理财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 33
+    },
+    {
+      "qa_id": "A08",
+      "type": "atom_recall",
+      "domain": "C2_宫位三方与身宫",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "本身有灾星的小孩子",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "善知人意",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "有大人的状态",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很危险",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 39
+    },
+    {
+      "qa_id": "A09",
+      "type": "atom_recall",
+      "domain": "C2_宫位三方与身宫",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "杀破狼",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "男人的命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "男人的八字",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "武官的命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "够强",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 33
+    },
+    {
+      "qa_id": "A10",
+      "type": "atom_recall",
+      "domain": "C2_宫位三方与身宫",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "女命坐太阴星很漂亮",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "女命太阴坐命漂亮如嫦娥"
+        },
+        {
+          "required": "白天晚上",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "不分昼夜都漂亮"
+        },
+        {
+          "required": "只要是月亮坐命的女孩子都长得很漂亮",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "太阴是月亮，女命太阴坐命漂亮如嫦娥，不分昼夜都漂亮"
+        }
+      ],
+      "answer_chars": 71
+    },
+    {
+      "qa_id": "A11",
+      "type": "atom_recall",
+      "domain": "C3_四化生年与化忌",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "科",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "权",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "禄",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "忌",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "主力星",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "从四化星开始讲",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "先从四化星讲起"
+        }
+      ],
+      "answer_chars": 35
+    },
+    {
+      "qa_id": "A12",
+      "type": "atom_recall",
+      "domain": "C3_四化生年与化忌",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "第一个都要看科权禄忌四化星",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "第一个先看科、权、禄、忌四化星"
+        },
+        {
+          "required": "先不要看什么宫、什么星",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "不先看什么宫、什么星"
+        }
+      ],
+      "answer_chars": 31
+    },
+    {
+      "qa_id": "A13",
+      "type": "atom_recall",
+      "domain": "C3_四化生年与化忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "科逢忌",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很想读书考试",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "怕",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "压力很大",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "考试中间",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 44
+    },
+    {
+      "qa_id": "A14",
+      "type": "atom_recall",
+      "domain": "C3_四化生年与化忌",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "有科没有权",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "专业知识",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "有专长"
+        },
+        {
+          "required": "不见得能够统御领导",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "但不能统御"
+        },
+        {
+          "required": "军师",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "参谋",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "顾问",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 37
+    },
+    {
+      "qa_id": "A15",
+      "type": "atom_recall",
+      "domain": "C3_四化生年与化忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "科权禄三会",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "财帛、官禄、迁移",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "都没关系",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "一方之主",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "天子命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 83
+    },
+    {
+      "qa_id": "A16",
+      "type": "atom_recall",
+      "domain": "C4_排盘定盘大限流年应期",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "小限一岁起于所指的那一格",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "女孩子是逆转",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "女孩子逆转"
+        }
+      ],
+      "answer_chars": 81
+    },
+    {
+      "qa_id": "A17",
+      "type": "atom_recall",
+      "domain": "C4_排盘定盘大限流年应期",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "局数只是",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "原文先说局数用于排局定星座，又说用来定大限起算岁数，两层都要保留"
+        },
+        {
+          "required": "定星座",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "二局代表从2岁开始算到11岁",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "二局大限从2岁起算到11岁"
+        },
+        {
+          "required": "12到21",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "22到31",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 89
+    },
+    {
+      "qa_id": "A18",
+      "type": "atom_recall",
+      "domain": "C4_排盘定盘大限流年应期",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "小儿善知人意",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "有大人的样子",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "没有小孩子的天真活泼",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "却没有小孩的天真活泼"
+        },
+        {
+          "required": "主夭折",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "七岁以前",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 64
+    },
+    {
+      "qa_id": "A19",
+      "type": "atom_recall",
+      "domain": "C4_排盘定盘大限流年应期",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "3-12岁同个八字",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "例如3到12岁同个八字"
+        },
+        {
+          "required": "换成男的",
+          "literal": true,
+          "semantic_credit": true,
+          "observed": "换成男命"
+        },
+        {
+          "required": "把流年改一下",
+          "literal": true,
+          "semantic_credit": true,
+          "observed": "把流年改一下"
+        }
+      ],
+      "answer_chars": 89
+    },
+    {
+      "qa_id": "A20",
+      "type": "atom_recall",
+      "domain": "C4_排盘定盘大限流年应期",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "排流月",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "把斗君找出来",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "今年是什么年",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 41
+    },
+    {
+      "qa_id": "A21",
+      "type": "atom_recall",
+      "domain": "C5_六亲婚姻事业财帛疾病官非",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "仆役宫都是吉星、贵星",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "合伙大吉",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "流年财星来会",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "合伙大利",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "流年是破财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不要说合伙",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 61
+    },
+    {
+      "qa_id": "A22",
+      "type": "atom_recall",
+      "domain": "C5_六亲婚姻事业财帛疾病官非",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "巨门和太阳同时会",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "巨门、太阳同时会到"
+        },
+        {
+          "required": "经商、财商",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "巨贾大生意",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 35
+    },
+    {
+      "qa_id": "A23",
+      "type": "atom_recall",
+      "domain": "C5_六亲婚姻事业财帛疾病官非",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "红鸾天喜交会",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "在命宫或者在夫妻宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "都很好",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 26
+    },
+    {
+      "qa_id": "A24",
+      "type": "atom_recall",
+      "domain": "C5_六亲婚姻事业财帛疾病官非",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "廉贞贪狼或廉贞破军",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不管男命女命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "非生离就是死别",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "没有例外",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 45
+    },
+    {
+      "qa_id": "A25",
+      "type": "atom_recall",
+      "domain": "C5_六亲婚姻事业财帛疾病官非",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "女人的命福德宫非常重要",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "女命要特别看重福德宫：福德宫非常重要"
+        },
+        {
+          "required": "等于是夫妻",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "福德宫很差",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不用谈",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "就不必再谈了"
+        }
+      ],
+      "answer_chars": 95
+    },
+    {
+      "qa_id": "A26",
+      "type": "atom_recall",
+      "domain": "C6_命相同参相法观人",
+      "pass": false,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "火形人",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "尖翘",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "头发尖尖",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "带点黄",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "皮包骨",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很亮",
+          "literal": false,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 34
+    },
+    {
+      "qa_id": "A27",
+      "type": "atom_recall",
+      "domain": "C6_命相同参相法观人",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "最好的眉",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "额头正中间",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "发际和眼睛正中央",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "发际和眼睛的正中央"
+        }
+      ],
+      "answer_chars": 39
+    },
+    {
+      "qa_id": "A28",
+      "type": "atom_recall",
+      "domain": "C6_命相同参相法观人",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "死色",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "将死可见的气色叫枯萎色"
+        },
+        {
+          "required": "枯萎色",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "青蓝色",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "死不一定因病",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "死亡不一定因病"
+        }
+      ],
+      "answer_chars": 50
+    },
+    {
+      "qa_id": "A29",
+      "type": "atom_recall",
+      "domain": "C6_命相同参相法观人",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "看相望人",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "要望神",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "神要正",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "眼珠子要正",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "眼睛大不见得好也不见得不好",
+          "literal": true,
+          "semantic_credit": true,
+          "observed": "大不见得好、也不见得不好"
+        },
+        {
+          "required": "要有神",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 72
+    },
+    {
+      "qa_id": "A30",
+      "type": "atom_recall",
+      "domain": "C6_命相同参相法观人",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "善眼一定是柔和的",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "凶眼",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很凶的眼睛主恶死",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "凶眼有凶光、闪烁像要杀人，这种眼睛主恶死"
+        },
+        {
+          "required": "横死在非命",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "横死、死在非命"
+        }
+      ],
+      "answer_chars": 86
+    },
+    {
+      "qa_id": "A31",
+      "type": "atom_recall",
+      "domain": "C7_阳宅阴宅风水化解",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "太太比较好点",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "太太比较好"
+        },
+        {
+          "required": "夫妻好点",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "夫妻比较好"
+        },
+        {
+          "required": "住西北",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "唯一的方法",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "唯一方法"
+        }
+      ],
+      "answer_chars": 27
+    },
+    {
+      "qa_id": "A32",
+      "type": "atom_recall",
+      "domain": "C7_阳宅阴宅风水化解",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "二婚命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "晚点结婚",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "42岁再结",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "四十二岁再结婚"
+        },
+        {
+          "required": "算命的方法都不能化解",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "消极",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 84
+    },
+    {
+      "qa_id": "A33",
+      "type": "atom_recall",
+      "domain": "C7_阳宅阴宅风水化解",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "并非无解",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "用阳宅一下",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "解掉",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "人间道",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 37
+    },
+    {
+      "qa_id": "A34",
+      "type": "atom_recall",
+      "domain": "C7_阳宅阴宅风水化解",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "西南角",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不管未婚已婚",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "不管未婚或已婚"
+        },
+        {
+          "required": "代表她是孤单的",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "代表孤单、更孤"
+        },
+        {
+          "required": "坤为地纯阴",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "西南是坤卦，六爻皆阴，是纯阴之位"
+        }
+      ],
+      "answer_chars": 76
+    },
+    {
+      "qa_id": "A35",
+      "type": "atom_recall",
+      "domain": "C7_阳宅阴宅风水化解",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "掌上奇门以看气色为主",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "掌上奇门主要看气色"
+        },
+        {
+          "required": "手上黑黑",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "破财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "受心情影响",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "第二天早上起来手就黑了",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 108
+    },
+    {
+      "qa_id": "A36",
+      "type": "atom_recall",
+      "domain": "C8_批命原则步骤与禁忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "批例三这种八字",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "重点",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "婚姻跟疾厄",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "其他都没有什么",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 32
+    },
+    {
+      "qa_id": "A37",
+      "type": "atom_recall",
+      "domain": "C8_批命原则步骤与禁忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "先有孩子",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "这没什么",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很正常",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "我只是讲",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "没有说他不好",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 78
+    },
+    {
+      "qa_id": "A38",
+      "type": "atom_recall",
+      "domain": "C8_批命原则步骤与禁忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "10岁",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "20岁",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "30岁",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "40岁",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "结果不一样",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 36
+    },
+    {
+      "qa_id": "A39",
+      "type": "atom_recall",
+      "domain": "C8_批命原则步骤与禁忌",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "个性刚强固执",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "刚愎自用的人"
+        },
+        {
+          "required": "批命时要记得提醒",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "要记得提醒他：刚愎自用的人最容易被人家利用"
+        },
+        {
+          "required": "刚愎自用的人最容易被人家利用",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 22
+    },
+    {
+      "qa_id": "A40",
+      "type": "atom_recall",
+      "domain": "C8_批命原则步骤与禁忌",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "反对说大概会平安",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "做生意大概会赚钱",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "很正确的果",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 86
+    },
+    {
+      "qa_id": "T01",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "一般算命",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "一般批命"
+        },
+        {
+          "required": "第一个",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "先抓"
+        },
+        {
+          "required": "科权禄忌四化星",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不先看什么宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "什么星",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 45
+    },
+    {
+      "qa_id": "T02",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "四化",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "固定",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "宫位",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不动",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "固定在宫位上不要动"
+        },
+        {
+          "required": "流年",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "飞来飞去",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "不会逐年飞布"
+        }
+      ],
+      "answer_chars": 60
+    },
+    {
+      "qa_id": "T03",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "批十年",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "大限宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "三方四正",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "对面",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "十年为主",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "先批十年大限总运为主"
+        },
+        {
+          "required": "小流年",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "辅",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "天空",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "地劫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "整体赚钱",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "这一年赔钱",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "那一年赔钱"
+        }
+      ],
+      "answer_chars": 84
+    },
+    {
+      "qa_id": "T04",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "父母",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "兄弟",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "子女",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不能只看本宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "对面",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "三方四正",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "科权禄",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 77
+    },
+    {
+      "qa_id": "T05",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "命宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "一定先看对面",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "然后再看三方",
+          "literal": true,
+          "semantic_credit": true,
+          "observed": "再看三方"
+        },
+        {
+          "required": "卯",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "未",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 43
+    },
+    {
+      "qa_id": "T06",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "文曲",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "文昌",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不论男女",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "文章盖世",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "唯一例外",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "太阴",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "才艺盖世",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 68
+    },
+    {
+      "qa_id": "T07",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "先查身宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "七杀临身",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "官",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不论",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "多败少成",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 73
+    },
+    {
+      "qa_id": "T08",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "第一个面临的总格",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "删掉重复",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "特殊例外格",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "日月夹财",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "紫府夹权",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "魁钺夹贵",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "羊陀夹杀",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "羊陀夹命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "反过来讲",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 139
+    },
+    {
+      "qa_id": "T09",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": true,
+      "requirements": [
+        {
+          "required": "孤鸾命",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "先",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "性",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "心",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "宗教",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "心经",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "再",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "温和",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "好对象",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "吹火嘴",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "不能被她害到",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 99
+    },
+    {
+      "qa_id": "T10",
+      "type": "flow_mandatory",
+      "domain": "批命流程",
+      "pass": true,
+      "literal_full": false,
+      "requirements": [
+        {
+          "required": "先看相",
+          "literal": false,
+          "semantic_credit": true,
+          "observed": "面相在前、疾厄宫在后：相上看完再看命格疾厄宫"
+        },
+        {
+          "required": "相上",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "命格",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "疾厄宫",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "廉贞破军",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "廉贞贪狼",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "横祸",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        },
+        {
+          "required": "病灾",
+          "literal": true,
+          "semantic_credit": false,
+          "observed": null
+        }
+      ],
+      "answer_chars": 70
+    }
+  ]
+}

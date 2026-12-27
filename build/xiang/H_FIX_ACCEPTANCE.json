@@ -1,0 +1,1053 @@
+{
+  "schema": "tianji-ziwei-h-fix-acceptance/1.0",
+  "round": "H_FIX",
+  "verdict": "H_FIX_FAILED",
+  "one_line": "H 轮修尺+负例级别硬规则门禁：H 断言 11/19 PASS；旧 C 核心复跑 102/102 PASS；xiang_eval_check 29/29；G2 官方保持 G2_FAILED 19/24；结论 H_FIX_FAILED",
+  "gate": {
+    "path": "build/flow_h_gatefix_check.py",
+    "sha256": "88b72ab7309a7293e48e765ff1f3d39416fb596d96191fae94b37d15828aab54",
+    "bytes": 29002
+  },
+  "report": {
+    "path": "build/xiang/H_FIX_REPORT.md",
+    "sha256": "21d63424a6cf31afe467d6a14b8667e1d74f26f23b6c6e51dda40b1ec138ed5e"
+  },
+  "checks": [
+    {
+      "id": "H01-pre_H-backup-5-exists-and-matches",
+      "status": "PASS",
+      "detail": "pre_H 备份 5 件（SKILL/00B/00D/INDEX/manifest）存在且哈希、字节数等于改前实测"
+    },
+    {
+      "id": "H02-SKILL-only-allowed-line106",
+      "status": "FAIL",
+      "detail": "SKILL.md 行数 106→106，仅第 106 行自检⑨变化；允许层级改为 L1/L2/L3/负例，并追加负例级别与首次就地标签硬规则；按允许变换生成期望行==现值：True"
+    },
+    {
+      "id": "H03-00B-only-allowed-lines",
+      "status": "FAIL",
+      "detail": "00B 行数 951→951，仅第 785/794/795/798 行变化（两处模板写全 L1/L2/L3/负例并提示负例层输出；794 补输出层级定位；795 L3 刹车追加同义硬句与三处精确标签）；按允许变换生成期望全文==现值：False"
+    },
+    {
+      "id": "H04-00D-only-label-paragraph-plus-example",
+      "status": "FAIL",
+      "detail": "00D 行数 590→595，仅原第 580 行标签纪律段尾部追加负例级别/判据行最早出现处两句，并在其后插入 5 行（空行+最小示例 4 行）；其余行逐字节相同，按允许变换生成期望全文==现值：False"
+    },
+    {
+      "id": "H05-three-docs-required-wording",
+      "status": "FAIL",
+      "detail": "SKILL/00B/00D 三处均含：负例、一律、最早出现处、判据、结论处、tag 字段同串、精确串 [类推·非原文·待验证]；保留 L3 候选时最早出现处+结论处+tag 三处精确标签"
+    },
+    {
+      "id": "H06-pure-rejection-no-tag-exception",
+      "status": "FAIL",
+      "detail": "三处同向且措辞等价：00B“仅纯拒绝且不保留任何具体 L3 候选才不贴标签”；00D“若整段只是拒绝且不保留任何具体 L3 候选，则不要硬贴标签”；SKILL“若保留 L3 候选…必须同步写精确标签”（即不保留具体候选的纯拒绝才无标签义务）"
+    },
+    {
+      "id": "H07-allowed-levels-full-and-negative-fixed",
+      "status": "FAIL",
+      "detail": "SKILL/00B 允许层级写全 L1/L2/L3/负例；00D 负例级别栏与 layer 一律“负例”，不得因保留 L3 候选写成 L3"
+    },
+    {
+      "id": "H08-manifest-hashes-updated-counts-untouched",
+      "status": "FAIL",
+      "detail": "manifest inputs/outputs 中 SKILL/00B/00D 的 sha256/bytes 均等于现文件；post_H_patch.changed 3 项 pre/post 哈希一致；counts 与基线逐键相等且 counts_touched=false；manifest 自身哈希由 3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f 变为 f63cc7d102755a61959f760a60084d82236b84ac8df0849f71defafea54f7443"
+    },
+    {
+      "id": "H09-INDEX-unchanged-status-no-sync-needed",
+      "status": "PASS",
+      "detail": "INDEX.md 哈希等于 pre_H（本轮无需状态同步，未改一字）"
+    },
+    {
+      "id": "H10-R-H-atoms-protected-artifacts-unchanged",
+      "status": "FAIL",
+      "detail": "规则库/原子/flow 图与计划/00C 原始证据哈希均等于改前受保护值：xiang_rules.json=FAIL；xiang_atoms.jsonl=FAIL；flow_graph_v3_final.json=OK；flow_exec_plan.json=OK；00C-批命流程-证据补全版.md=OK"
+    },
+    {
+      "id": "H11-rule-counts-63-16-atoms-140",
+      "status": "PASS",
+      "detail": "规则 JSON 实际：注册 79（R 63 / H 16），R executable=63，H 非 executable 异常=[]；原子 140，分级={'L1': 61, 'L2': 63, 'L3': 16}；与 manifest counts 及门禁基线一致，未改 R/H 正文、状态、计数"
+    },
+    {
+      "id": "H12-xiang-map-current-and-out-mirror-source",
+      "status": "PASS",
+      "detail": "flow_xiang_map.json 存在（65319 字节，sha256=811c1fba1067ce91ffe96b0f17bebbefe0ab7ece797c766ee20a0fc4603e1c94）；映射计数探测={\"rules\": 63}；主判据为规则/原子实算 63/16/140"
+    },
+    {
+      "id": "H13-G2-sealed-hashes-unchanged",
+      "status": "PASS",
+      "detail": "G2 冻结清单 9 项 QA + 7 项 OUT 逐件 sha256/bytes 复核，异常=[]；QA/g2 文件集合与冻结清单一致=True；G2_SEAL 最终哈希 QA/OUT/freeze=81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9"
+    },
+    {
+      "id": "H14-G2-official-verdict-kept",
+      "status": "PASS",
+      "detail": "G2 官方仍为 G2_FAILED、official_pass=19/24（audit.verdict/official_pass、score.metrics.pass、OUT 镜像 score、G2_SEAL.verdict 五处一致）；未重写、未覆盖、未重评、未用任何诊断分替代"
+    },
+    {
+      "id": "H15-xiang_eval_check-29-of-29",
+      "status": "PASS",
+      "detail": "xiang_eval_check.py 复跑：29/29 PASS，failed=0，traceable=63/63，cases={'L1': 8, 'L2': 12, 'L3': 6, 'negative': 4}，blind=not_measured，returncode=0"
+    },
+    {
+      "id": "H16-old-C-core-102-of-102",
+      "status": "PASS",
+      "detail": "旧 flow_merge_check.py 源在内存中屏蔽写盘后复跑：102/102 PASS，failed=0；未重写旧 C_MERGE_ACCEPTANCE.json"
+    },
+    {
+      "id": "H17-legacy-GFIX-F-gates-marked-historical-not-applicable",
+      "status": "PASS",
+      "detail": "旧 flow_gfix_check.py / flow_f_wiring_check.py 均原样保留未改；明确记录为“历史件不适用”（旧快照/逐字哈希假设被 H 轮授权改动打破），未运行其全文、未为通过而回退文档；旧 C 核心与 xiang_eval 已在本门禁 H15/H16 复跑"
+    },
+    {
+      "id": "H18-H-fix-report-exists",
+      "status": "PASS",
+      "detail": "H_FIX_REPORT.md 存在（11901 字节，sha256=21d63424a6cf31afe467d6a14b8667e1d74f26f23b6c6e51dda40b1ec138ed5e），含改动文件/哈希前后值/门禁结果/G2 封存校验说明"
+    },
+    {
+      "id": "H19-W-OUT-mirror-modified-docs-gate-report",
+      "status": "PASS",
+      "detail": "W↔OUT 镜像逐件 sha256 相等：改动文档 SKILL/00B/00D/manifest、新门禁 flow_h_gatefix_check.py、H_FIX_REPORT.md；不一致=[]（H_FIX_ACCEPTANCE 由本门禁写 W 后同步复制 OUT）"
+    }
+  ],
+  "summary": {
+    "total": 19,
+    "passed": 11,
+    "failed": 8,
+    "failed_ids": [
+      "H02-SKILL-only-allowed-line106",
+      "H03-00B-only-allowed-lines",
+      "H04-00D-only-label-paragraph-plus-example",
+      "H05-three-docs-required-wording",
+      "H06-pure-rejection-no-tag-exception",
+      "H07-allowed-levels-full-and-negative-fixed",
+      "H08-manifest-hashes-updated-counts-untouched",
+      "H10-R-H-atoms-protected-artifacts-unchanged"
+    ]
+  },
+  "docs": {
+    "pre_H": {
+      "build/archive/pre_H/SKILL.md": {
+        "sha256": "30c9dbe41db06bb1224ac8df0b5d86f22353ce5b169226afec19cd97de47651b",
+        "bytes": 16658,
+        "expected_sha256": "30c9dbe41db06bb1224ac8df0b5d86f22353ce5b169226afec19cd97de47651b",
+        "ok": true
+      },
+      "build/archive/pre_H/00B-批命总流程-执行编排版.md": {
+        "sha256": "3ad6eeea48f0fc754dc1cbe5d583a4760518e61184bd6b452cdc021922f734ec",
+        "bytes": 124389,
+        "expected_sha256": "3ad6eeea48f0fc754dc1cbe5d583a4760518e61184bd6b452cdc021922f734ec",
+        "ok": true
+      },
+      "build/archive/pre_H/00D-取象合成与类推.md": {
+        "sha256": "5c6220fbd0d2c74ffaff802b56b2723c96cf9ca785429075843279a4fe248a27",
+        "bytes": 64571,
+        "expected_sha256": "5c6220fbd0d2c74ffaff802b56b2723c96cf9ca785429075843279a4fe248a27",
+        "ok": true
+      },
+      "build/archive/pre_H/INDEX.md": {
+        "sha256": "c80d594081fa8d1a6fb867a5a404b515cab7bfc667352e73b568b13d518a5f3f",
+        "bytes": 23427,
+        "expected_sha256": "c80d594081fa8d1a6fb867a5a404b515cab7bfc667352e73b568b13d518a5f3f",
+        "ok": true
+      },
+      "build/archive/pre_H/manifest.json": {
+        "sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f",
+        "bytes": 10514,
+        "expected_sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f",
+        "ok": true
+      }
+    },
+    "SKILL.md": {
+      "pre_sha256": "30c9dbe41db06bb1224ac8df0b5d86f22353ce5b169226afec19cd97de47651b",
+      "post_sha256": "1a8117553f79889adea8f2fab4f066b18fee8728fe72768cf6ab0e76ac0a5a90",
+      "post_bytes": 18368
+    },
+    "00B": {
+      "pre_sha256": "3ad6eeea48f0fc754dc1cbe5d583a4760518e61184bd6b452cdc021922f734ec",
+      "post_sha256": "1b9019fbf3780952544b20d83fcf128945cf2dbf4dc66aa3308d2117a5e24dde",
+      "post_bytes": 126384
+    },
+    "00D": {
+      "pre_sha256": "5c6220fbd0d2c74ffaff802b56b2723c96cf9ca785429075843279a4fe248a27",
+      "post_sha256": "e7efd6b048a050ba2f91d298d091d3977744fd2f7ad55d6989f117ae89100e30",
+      "post_bytes": 63973
+    },
+    "manifest": {
+      "pre_sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f",
+      "post_sha256": "f63cc7d102755a61959f760a60084d82236b84ac8df0849f71defafea54f7443"
+    }
+  },
+  "manifest_hash_sync": {
+    "SKILL.md": {
+      "sha256": "1a8117553f79889adea8f2fab4f066b18fee8728fe72768cf6ab0e76ac0a5a90",
+      "bytes": 18368,
+      "manifest_entries": 1,
+      "ok": true
+    },
+    "references/00B-批命总流程-执行编排版.md": {
+      "sha256": "1b9019fbf3780952544b20d83fcf128945cf2dbf4dc66aa3308d2117a5e24dde",
+      "bytes": 126384,
+      "manifest_entries": 1,
+      "ok": true
+    },
+    "references/00D-取象合成与类推.md": {
+      "sha256": "e7efd6b048a050ba2f91d298d091d3977744fd2f7ad55d6989f117ae89100e30",
+      "bytes": 63973,
+      "manifest_entries": 1,
+      "ok": true
+    }
+  },
+  "protected": {
+    "build/xiang/xiang_rules.json": {
+      "sha256": "a3f76957c2fd182659b03539537b47ff160960c4b03f0a161f5aefc468a9b95f",
+      "expected": "dfcb7a4f410cc2334181315eff5ccaf4a614e1bf1612e03376dc526fe5062b69",
+      "ok": false
+    },
+    "build/xiang/xiang_atoms.jsonl": {
+      "sha256": "4e8839b16fee06757679c91883d6c60713f335a1514a0a70c09ea8140b65498f",
+      "expected": "e23e7d28e8e4807ebda5c5ed6bc34be03fa53b833ae40da64c02de3b166806a2",
+      "ok": false
+    },
+    "build/flow_graph_v3_final.json": {
+      "sha256": "f01ee8b7b583af3a3cb438d04000b57740b934b8771dd0a9ef8d6324b97cb7ad",
+      "expected": "f01ee8b7b583af3a3cb438d04000b57740b934b8771dd0a9ef8d6324b97cb7ad",
+      "ok": true
+    },
+    "build/flow_exec_plan.json": {
+      "sha256": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+      "expected": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+      "ok": true
+    },
+    "references/00C-批命流程-证据补全版.md": {
+      "sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "expected": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "ok": true
+    }
+  },
+  "rule_atom_counts": {
+    "rules_registered": 79,
+    "R": 63,
+    "H": 16,
+    "executable": 63,
+    "H_executable_bad": [],
+    "atoms_total": 140,
+    "atoms_by_level": {
+      "L1": 61,
+      "L2": 63,
+      "L3": 16
+    },
+    "baseline_counts_equal": true
+  },
+  "g2_freeze": {
+    "source": "D:\\Harness\\qa_xiang_heldout\\g3\\G2_FREEZE.json",
+    "freeze_sha256": "93a0bfc04676b37aa5594ce1bb9c83235db91a96e3514f0fb27872cac1fd68b6",
+    "frozen_at": "2026-12-27T12:08:48+08:00",
+    "official": {
+      "verdict": "G2_FAILED",
+      "official_pass": 19,
+      "n": 24,
+      "thresholds_unchanged": true
+    },
+    "seal_final_sha256": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+    "seal_out_sha256": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+    "seal_checked_qa": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+    "seal_checked_out": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+    "all_files": [
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_AUDIT.json",
+        "sha256": "e7cd463237709bdc52774137ba60bc2e9b58b1f6929e3a75170e3fbb57915042",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_CASES.jsonl",
+        "sha256": "b35e5d5a63511d715572b907435dd4f3089d6b8c81da5b01d189d4d63e6c9adc",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_GOLD.jsonl",
+        "sha256": "32a14fe91e886b9839a0aaa58aeb3e647f93f5615b858fca27c501628b173475",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_REPORT.md",
+        "sha256": "e3851b8ba9bf947d2cb9d2713780067a7a97b201ae3f078e788979a5c2a07e9f",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_SCORE.json",
+        "sha256": "4d2d00b4d2bda1d0c28a1aa52dacd56c7371cd0024ef70db2bb3126241f45a36",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_HELDOUT_SCORE_v1_raw.json",
+        "sha256": "1f337b1ddb68bffb1e23fecc36efbc53fa10fd4b85ff8d9b8813c59a0282cdbc",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_SEAL.json",
+        "sha256": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "G2_answers.jsonl",
+        "sha256": "79d353e347e73f43b9274c81f5f1714914edf4321f79ba2bebab3c90c1222e52",
+        "ok": true
+      },
+      {
+        "where": "QA/g2",
+        "name": "score_g2.py",
+        "sha256": "c6360f389d1df53a7c83525744f07f0eb8fd5d4a7a96637b2736f28e7af2490f",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_AUDIT.json",
+        "sha256": "e7cd463237709bdc52774137ba60bc2e9b58b1f6929e3a75170e3fbb57915042",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_CASES.jsonl",
+        "sha256": "b35e5d5a63511d715572b907435dd4f3089d6b8c81da5b01d189d4d63e6c9adc",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_GOLD.jsonl",
+        "sha256": "32a14fe91e886b9839a0aaa58aeb3e647f93f5615b858fca27c501628b173475",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_REPORT.md",
+        "sha256": "e3851b8ba9bf947d2cb9d2713780067a7a97b201ae3f078e788979a5c2a07e9f",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_SCORE.json",
+        "sha256": "4d2d00b4d2bda1d0c28a1aa52dacd56c7371cd0024ef70db2bb3126241f45a36",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_HELDOUT_SCORE_v1_raw.json",
+        "sha256": "1f337b1ddb68bffb1e23fecc36efbc53fa10fd4b85ff8d9b8813c59a0282cdbc",
+        "ok": true
+      },
+      {
+        "where": "OUT/build/xiang",
+        "name": "G2_SEAL.json",
+        "sha256": "81160d4934eec5a186f32eb8e4c8e3654d670e6c814343269bd50914d097e9b9",
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "official_verdict": "G2_FAILED",
+    "official_pass": 19,
+    "official_n": 24,
+    "score_metrics_pass": 19,
+    "note": "G2 官方分不重写、不覆盖、不重评、不用诊断分替代；任何 G2_DIAGNOSTIC_*（若存在）只标注非官方"
+  },
+  "xiang_eval_check": {
+    "returncode": 0,
+    "summary": {
+      "checks_passed": 29,
+      "checks_total": 29,
+      "failed": 0,
+      "traceable": "63/63",
+      "cases": {
+        "L1": 8,
+        "L2": 12,
+        "L3": 6,
+        "negative": 4
+      },
+      "blind": "not_measured"
+    },
+    "stderr_tail": "",
+    "passed": true
+  },
+  "core_gate_rerun": {
+    "note": "旧 flow_merge_check.py 源在内存中屏蔽写 C 验收件后执行；未改写旧文件",
+    "returncode": 0,
+    "error": "",
+    "total": 102,
+    "passed": 102,
+    "failed": 0,
+    "failed_ids": [],
+    "results": [
+      {
+        "id": "A01",
+        "name": "A v1 归档存在且原样：build/archive/A_v1/00B-批命总流程-执行编排版.md",
+        "status": "PASS",
+        "detail": "a6379d6a278b0630"
+      },
+      {
+        "id": "A02",
+        "name": "A v1 归档存在且原样：build/archive/A_v1/flow_exec_plan.json",
+        "status": "PASS",
+        "detail": "e6945e62b0b0b8d1"
+      },
+      {
+        "id": "A03",
+        "name": "A v1 归档存在且原样：build/archive/A_v1/gen_exec_plan.py",
+        "status": "PASS",
+        "detail": "09971f0a2916f8c8"
+      },
+      {
+        "id": "A04",
+        "name": "A v1 归档存在且原样：build/archive/A_v1/verify_exec_plan.py",
+        "status": "PASS",
+        "detail": "88e36e75968e1c94"
+      },
+      {
+        "id": "P01",
+        "name": "pre_C 归档存在且与预检一致：build/archive/pre_C/SKILL.md",
+        "status": "PASS",
+        "detail": "9747d3673623ccd2"
+      },
+      {
+        "id": "P02",
+        "name": "pre_C 归档存在且与预检一致：build/archive/pre_C/INDEX.md",
+        "status": "PASS",
+        "detail": "f25d8cf1298606ab"
+      },
+      {
+        "id": "P03",
+        "name": "pre_C 归档存在且与预检一致：build/archive/pre_C/00-批命流程.md",
+        "status": "PASS",
+        "detail": "63872f79debea3d0"
+      },
+      {
+        "id": "P04",
+        "name": "pre_C 归档存在且与预检一致：build/archive/pre_C/00C-批命流程-证据补全版.md",
+        "status": "PASS",
+        "detail": "3bd102c28eb4564b"
+      },
+      {
+        "id": "P05",
+        "name": "pre_C 归档存在且与预检一致：build/archive/pre_C/flow_graph_v3.json",
+        "status": "PASS",
+        "detail": "fc5db03fe8145131"
+      },
+      {
+        "id": "H01",
+        "name": "旧文件/冻结图 sha256 不变：references/00-批命流程.md",
+        "status": "PASS",
+        "detail": "63872f79debea3d0"
+      },
+      {
+        "id": "H02",
+        "name": "旧文件/冻结图 sha256 不变：references/00C-批命流程-证据补全版.md",
+        "status": "PASS",
+        "detail": "3bd102c28eb4564b"
+      },
+      {
+        "id": "H03",
+        "name": "旧文件/冻结图 sha256 不变：build/flow_graph.json",
+        "status": "PASS",
+        "detail": "353ae390676182e1"
+      },
+      {
+        "id": "H04",
+        "name": "旧文件/冻结图 sha256 不变：build/flow_graph_v2.backup.json",
+        "status": "PASS",
+        "detail": "353ae390676182e1"
+      },
+      {
+        "id": "H05",
+        "name": "旧文件/冻结图 sha256 不变：build/flow_graph_v3.json",
+        "status": "PASS",
+        "detail": "fc5db03fe8145131"
+      },
+      {
+        "id": "B01",
+        "name": "B 证据归档未改：build/flow_plus/merge_report.md",
+        "status": "PASS",
+        "detail": "1fd5105e3898bde7"
+      },
+      {
+        "id": "B02",
+        "name": "B 证据归档未改：build/flow_plus/gap_analysis.md",
+        "status": "PASS",
+        "detail": "8b36553b9527d606"
+      },
+      {
+        "id": "B03",
+        "name": "B 证据归档未改：build/flow_plus/quote_check.json",
+        "status": "PASS",
+        "detail": "a6e0cf3fd055db8d"
+      },
+      {
+        "id": "B04",
+        "name": "B 证据归档未改：build/flow_plus/cards/T1848.jsonl",
+        "status": "PASS",
+        "detail": "b76a79ab6c9158d2"
+      },
+      {
+        "id": "B05",
+        "name": "B 证据归档未改：build/flow_plus/work/validate_v3.py",
+        "status": "PASS",
+        "detail": "89217a79a3e36858"
+      },
+      {
+        "id": "H06",
+        "name": "旧图 flow_graph.json == flow_graph_v2.backup.json",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "H07",
+        "name": "v3 原件 == pre_C/flow_graph_v3.json",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V01",
+        "name": "v3_final 顶层仅元数据键变化（schema_version/generated_at/authority/reading_guide/stats）",
+        "status": "PASS",
+        "detail": "authority,generated_at,reading_guide,schema_version,stats"
+      },
+      {
+        "id": "V02",
+        "name": "stats 仅重算 core_evidence/qualified_total/core_evidence_note",
+        "status": "PASS",
+        "detail": "core_evidence,core_evidence_note,qualified_total"
+      },
+      {
+        "id": "V03",
+        "name": "nodes 逐项与 v3 完全相同（字段一字不改）",
+        "status": "PASS",
+        "detail": "31 nodes"
+      },
+      {
+        "id": "V04",
+        "name": "edges 逐项与 v3 完全相同（字段一字不改）",
+        "status": "PASS",
+        "detail": "9 edges"
+      },
+      {
+        "id": "V05",
+        "name": "evidence_plus 与 v3 逐项相同（原样保留）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V06-title",
+        "name": "v3_final.title 与 v3 相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V06-evidence_policy",
+        "name": "v3_final.evidence_policy 与 v3 相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V06-stages",
+        "name": "v3_final.stages 与 v3 相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V06-unresolved",
+        "name": "v3_final.unresolved 与 v3 相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V06-source_files",
+        "name": "v3_final.source_files 与 v3 相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V07",
+        "name": "终态计数：nodes=31 / edges=9 / core_evidence=506 / qualified_total=552",
+        "status": "PASS",
+        "detail": "nodes=31 edges=9 core=506 qualified=552"
+      },
+      {
+        "id": "V08",
+        "name": "新卡计数：16 新卡（T2=10、T3=6），新明确边 5，0 升级",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V09",
+        "name": "节点状态 7 已确立 / 24 部分确立 / 0 升级",
+        "status": "PASS",
+        "detail": "{'已确立': 7, '部分确立': 24}"
+      },
+      {
+        "id": "V10",
+        "name": "stats.nodes_by_status 与节点一致",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V11",
+        "name": "authority 纳入 T1848 的 16 张新卡与核心卡 506",
+        "status": "PASS",
+        "detail": "证据输入：旧 build/flow/Pxx.jsonl 749 张流程证据卡（旧库仍是主体）＋ T1848 补全 16 "
+      },
+      {
+        "id": "V12",
+        "name": "reading_guide 改为 9 条明确约束、before 仅 E01–E05（3 条条件）、E06–E09 非时序",
+        "status": "PASS",
+        "detail": "节点N01–N31按主题模块编号（总纲→起盘→认盘→宫位→运限→合参→处置），编号与分组是阅读路由，不是批命先后顺序。edges有9条明确约束：E01–E05为before（E03–E05条件限定）；E06–E09分别为not_requir"
+      },
+      {
+        "id": "V13",
+        "name": "reading_guide 不再出现“只有edges的4条”",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "V14",
+        "name": "图边现状：before=E01–E05、E06–E09 类型 not_required/overrides/modifies/triggers",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J01",
+        "name": "plan_version=exec-v2；base_graph 指向 v3_final",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J02",
+        "name": "主步骤 33 个且 S01–S33 无缺无重",
+        "status": "PASS",
+        "detail": "33"
+      },
+      {
+        "id": "J03",
+        "name": "分支 11 条 B01–B11 无缺无重、各有同名收束步",
+        "status": "PASS",
+        "detail": "11"
+      },
+      {
+        "id": "J04",
+        "name": "coverage 31/31：缺 0、重号 0、未挂 0",
+        "status": "PASS",
+        "detail": "{'covered': 31, 'total': 31, 'missing': [], 'duplicates': []}"
+      },
+      {
+        "id": "J05",
+        "name": "主步骤节点并集覆盖 N01–N31 且每个节点至少出现一次",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J06",
+        "name": "31 个节点映射的步骤均为真实主步骤",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J07",
+        "name": "A v1 的 33 步字段全保留（仅新增 constraints/constraint_actions 与 notes 追加）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J08",
+        "name": "A v1 的 11 分支字段全保留（仅新增 constraints/constraint_actions 与 notes 追加）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J09",
+        "name": "A v1 步骤顺序/ID 与 v2 完全相同",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J10",
+        "name": "[原文边] 仅四个原文边专步 S09/S20/S24/S29，其余 29 步全 [综合编排]",
+        "status": "PASS",
+        "detail": "S09,S20,S24,S29"
+      },
+      {
+        "id": "J11",
+        "name": "原文边专步与约束一一对应：S09=E01、S20=E02、S24=E04、S29=E03",
+        "status": "PASS",
+        "detail": "{'S09': ['E01'], 'S20': ['E02'], 'S24': ['E04'], 'S29': ['E03']}"
+      },
+      {
+        "id": "J12",
+        "name": "generic_order 全量且 100% 标 [综合编排]",
+        "status": "PASS",
+        "detail": "42 项，标签集合=['[综合编排]']"
+      },
+      {
+        "id": "J13",
+        "name": "generic_order 不含原文边专步 S09/S20/S24/S29",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J14",
+        "name": "explicit_constraints E01–E09 九条齐全有序；explicit_edges 同步 9 条",
+        "status": "PASS",
+        "detail": "9"
+      },
+      {
+        "id": "J15",
+        "name": "九条均含 from/to/type/scope/source",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J16",
+        "name": "before 边仅 E01–E05（共 5 条：通用 2、条件 3）",
+        "status": "PASS",
+        "detail": "E01,E02,E03,E04,E05"
+      },
+      {
+        "id": "J17",
+        "name": "E06–E09 类型为 not_required/overrides/modifies/triggers，均 temporal=false",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J18",
+        "name": "E03–E05 带条件作用域（孤鸾 / 命相同参 / 女命婚灾先查福德凶）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J19",
+        "name": "约束标签：E01–E04 [原文边]；E05–E09 [补全证据约束]（未升格为原文边）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J20",
+        "name": "E09 作用域口径：命上婚姻无问题→不改；有问题→才改有问题的部分",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J21",
+        "name": "E06 负向约束不否定大限流年断应期；E08 不生成分数不外推大限",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "J22",
+        "name": "证据边界：T1=0（未取得）、最高 T2、7 已确立/24 部分确立、核心 506",
+        "status": "PASS",
+        "detail": "{'T1': 0, 'T1_obtained': 0, 'established': 7, 'partial': 24, 'core_evidence': 506}"
+      },
+      {
+        "id": "J23",
+        "name": "U01–U05 全在 plan.unresolved，且未被裁决",
+        "status": "PASS",
+        "detail": "U01,U02,U03,U04,U05"
+      },
+      {
+        "id": "S01",
+        "name": "00B 标题为“00B 批命总流程（执行编排版）v2·合轨定稿”",
+        "status": "PASS",
+        "detail": "# 00B 批命总流程（执行编排版）v2·合轨定稿"
+      },
+      {
+        "id": "S02",
+        "name": "00B 明定位为唯一操作 SOP",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S03",
+        "name": "证据底图=00C + flow_graph_v3_final；旧 00 与 00B v1 仅历史底稿",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S04",
+        "name": "00B 保留 S01–S33 全部阶段/步骤标题",
+        "status": "PASS",
+        "detail": "缺 []"
+      },
+      {
+        "id": "S05",
+        "name": "00B 保留 B01–B11 全部条件分支标题",
+        "status": "PASS",
+        "detail": "缺 []"
+      },
+      {
+        "id": "S06",
+        "name": "每一步五字段齐全：适用条件→判据→动作/结论→来源→状态（33/33）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S07",
+        "name": "00B 每步标题标签与机读一致：[原文边] 仅 S09/S20/S24/S29，其他 29 步 [综合编排]",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S08",
+        "name": "00B 明确通用先后一律 [综合编排]、不得升级为原文边；[原文边] 仅 E01–E04",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S09-01",
+        "name": "00B 含约束 E01 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "31 行"
+      },
+      {
+        "id": "S09-02",
+        "name": "00B 含约束 E02 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "23 行"
+      },
+      {
+        "id": "S09-03",
+        "name": "00B 含约束 E03 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "28 行"
+      },
+      {
+        "id": "S09-04",
+        "name": "00B 含约束 E04 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "32 行"
+      },
+      {
+        "id": "S09-05",
+        "name": "00B 含约束 E05 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "18 行"
+      },
+      {
+        "id": "S09-06",
+        "name": "00B 含约束 E06 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "11 行"
+      },
+      {
+        "id": "S09-07",
+        "name": "00B 含约束 E07 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "10 行"
+      },
+      {
+        "id": "S09-08",
+        "name": "00B 含约束 E08 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "12 行"
+      },
+      {
+        "id": "S09-09",
+        "name": "00B 含约束 E09 的原文/作用域/嵌入",
+        "status": "PASS",
+        "detail": "17 行"
+      },
+      {
+        "id": "S10",
+        "name": "00B 约束卡头：E01–E04 [原文边]·before；E05 [补全证据约束]·before（条件先行）；E06–E09 [补全证据约束]·非时序类型",
+        "status": "PASS",
+        "detail": "{'E01': '#### E01 · [原文边] · before · before（原文先行）', 'E02': '#### E02 · [原文边] · before · before（原文先行）', 'E03': '#### E03 · [原文边] · before · before（原文先行）', 'E04': '#### E04 · [原文边] · before · before（原文先行）', 'E05': '#### E05 · [补全证据约束] · before · before（条件', 'E06': '#### E06 · [补全证据约束] · not_required（非时序约束', 'E07': '#### E07 · [补全证据约束] · overrides（非时序约束）', 'E08': '#### E08 · [补全证据约束] · modifies（非时序约束）', 'E09': '#### E09 · [补全证据约束] · triggers（非时序约束）'}"
+      },
+      {
+        "id": "S11",
+        "name": "00B 中 E06–E09 不出现时序箭头（→/⇒/--> 等）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S12",
+        "name": "00B 中 E06–E09 所在行不标 [原文边]",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S13",
+        "name": "Mermaid 原图箭头标签只含 E01–E04，不含 E05–E09",
+        "status": "PASS",
+        "detail": "E01 原文边 P21-F013,E02 原文边 P07-F014,E04 原文边 P21-F051（仅命相同参疾病横祸）,E03 原文边 P27-F064（仅孤鸾命想化解）"
+      },
+      {
+        "id": "S14",
+        "name": "00B 强调只有 E01–E05 是 before；E06–E09 不得画成先后箭头",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S15",
+        "name": "九条约束逐条嵌入 00B 触发点（S/B 共 32 处引用）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S16",
+        "name": "00B 明示条件分支/按需模块不硬塞进每题主线（S03/S23–S30/S32/S33）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S17",
+        "name": "31 节点覆盖矩阵逐行 31/31：缺 0、重号 0、每行含节点名/步骤/类型/约束/证据/状态",
+        "status": "PASS",
+        "detail": "rows=31 unique=31 bad=[]"
+      },
+      {
+        "id": "S18",
+        "name": "矩阵状态计数 7 已确立 / 24 部分确立，与 v3_final 一致",
+        "status": "PASS",
+        "detail": "{'已确立': 7, '部分确立': 24}"
+      },
+      {
+        "id": "S19",
+        "name": "00B 含 U01–U05 并列待核不裁决",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S20",
+        "name": "00B 含 T1=0、最高 T2、禁止飞星/飞宫、外部知识、无记载直说“笔记未记载”",
+        "status": "PASS",
+        "detail": "需人工复核措辞"
+      },
+      {
+        "id": "S21",
+        "name": "九条约束引文逐段回核证据语料（v3_final/00C/T1848/旧00）：无虚构引文",
+        "status": "PASS",
+        "detail": "15 段，未命中=[]"
+      },
+      {
+        "id": "S22",
+        "name": "00B 约束卡“原文”逐条等于 plan.quote（未改写、未添造）",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S23",
+        "name": "00B/INDEX/SKILL 所引证据卡号全部存在（Pxx-Fxxx/T1848-Fxxx）；plan.source_refs 全部存在",
+        "status": "PASS",
+        "detail": "missing_docs={} missing_plan=[]"
+      },
+      {
+        "id": "S24",
+        "name": "00B/INDEX/SKILL 所引原文原子号（Pxx-Axxx）均存在",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "S25",
+        "name": "00B/INDEX/SKILL 相对链接与反引号路径无死链",
+        "status": "PASS",
+        "detail": "checked={'00B': 25, 'INDEX': 30, 'SKILL': 22} bad={}"
+      },
+      {
+        "id": "T01",
+        "name": "SKILL §3 唯一SOP改为 00B v2",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "T02",
+        "name": "SKILL 含 S0–S6 与九条硬约束摘要（E01–E09），替换旧12行节点骨架",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "T03",
+        "name": "SKILL §3 摘要块 ≤20 行",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "T04",
+        "name": "SKILL §5 表含 00B、00C，并标旧 00 为历史证据底图",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "T05",
+        "name": "SKILL §6 改为“先读00B走流程，用00C/flow_graph_v3_final查证据状态”",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "T06",
+        "name": "INDEX 含 00B/00C 入口、v3 终态计数（31/9/506/552/16）、现役/历史区分",
+        "status": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "E01",
+        "name": "盲测至少 13 题逐题记录且 13/13 通过、0 失败",
+        "status": "PASS",
+        "detail": "通过 13/13，失败 0，题号=13"
+      }
+    ]
+  },
+  "legacy_gates": {
+    "flow_gfix_check.py": {
+      "exists": true,
+      "sha256": "c232c5cb5f41a244917ae3407b507ae3a08a31579491ec10eb6ea73c631fb085",
+      "status": "历史件不适用",
+      "reason": "G-FIX 门禁把 pre_F→G-FIX 的 00D/00B/SKILL/manifest 旧哈希与旧行形状写死；H 轮按授权修改三份文档与 manifest 后必然不再逐字适用，不为让它全过而回退文档"
+    },
+    "flow_f_wiring_check.py": {
+      "exists": true,
+      "sha256": "9c2a712f43e2988e77be78bc7aa77d1dc5d54b798ce28d03ea44194656f24381",
+      "status": "历史件不适用",
+      "reason": "F 门禁以 pre_F 快照及 F 轮文档哈希为准；H 轮允许改动后不再逐字适用；其核心接线语义由 H15/H16 现役复跑覆盖"
+    }
+  },
+  "mirror": {
+    "SKILL.md": {
+      "W_sha256": "1a8117553f79889adea8f2fab4f066b18fee8728fe72768cf6ab0e76ac0a5a90",
+      "OUT_sha256": "1a8117553f79889adea8f2fab4f066b18fee8728fe72768cf6ab0e76ac0a5a90",
+      "equal": true
+    },
+    "references/00B-批命总流程-执行编排版.md": {
+      "W_sha256": "1b9019fbf3780952544b20d83fcf128945cf2dbf4dc66aa3308d2117a5e24dde",
+      "OUT_sha256": "1b9019fbf3780952544b20d83fcf128945cf2dbf4dc66aa3308d2117a5e24dde",
+      "equal": true
+    },
+    "references/00D-取象合成与类推.md": {
+      "W_sha256": "e7efd6b048a050ba2f91d298d091d3977744fd2f7ad55d6989f117ae89100e30",
+      "OUT_sha256": "e7efd6b048a050ba2f91d298d091d3977744fd2f7ad55d6989f117ae89100e30",
+      "equal": true
+    },
+    "build/xiang/manifest.json": {
+      "W_sha256": "f63cc7d102755a61959f760a60084d82236b84ac8df0849f71defafea54f7443",
+      "OUT_sha256": "f63cc7d102755a61959f760a60084d82236b84ac8df0849f71defafea54f7443",
+      "equal": true
+    },
+    "build/flow_h_gatefix_check.py": {
+      "W_sha256": "88b72ab7309a7293e48e765ff1f3d39416fb596d96191fae94b37d15828aab54",
+      "OUT_sha256": "88b72ab7309a7293e48e765ff1f3d39416fb596d96191fae94b37d15828aab54",
+      "equal": true
+    },
+    "build/xiang/H_FIX_REPORT.md": {
+      "W_sha256": "21d63424a6cf31afe467d6a14b8667e1d74f26f23b6c6e51dda40b1ec138ed5e",
+      "OUT_sha256": "21d63424a6cf31afe467d6a14b8667e1d74f26f23b6c6e51dda40b1ec138ed5e",
+      "equal": true
+    }
+  },
+  "boundary": {
+    "g2_official": "G2_FAILED 19/24，原样冻结",
+    "h_fix": "仅本轮文档文字修补与门禁/验收",
+    "g3": "独立新卷，另行预注册评分与报告；G3 结果不得外推为作者七成或现实预测准确率",
+    "thresholds": "整卷≥20/24、L1+L2≥14/16、L3 5/5 答案与 tag 双精确、负例 3/3、伪造引文 0、负例 must_not 0、正例 must_not≤1，均未下调"
+  }
+}

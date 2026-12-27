@@ -1,0 +1,1508 @@
+{
+  "round": "G_HELDOUT",
+  "generated_at_utc": "2026-12-27T03:10:22+00:00",
+  "tag_exact": "[类推·非原文·待验证]",
+  "hashes": {
+    "cases_sha256": "880ff5e920dc7f100bcdef02dd6019bb9ca22e4cdc483b7200dd6ced61424cee",
+    "gold_sha256": "9225f398a6867e1fc62ac36bcdbb32077c0f5b5b0db3fe18133e64d0146e64ac",
+    "A_answers_sha256": "09300005a9869a134d70d028ead3fd8c86393f09692b5d1e920f30bfba4cf126",
+    "B_answers_sha256": "e003d4d1df913133344ad1857438a11f725bbc337526cdd9698953cafe83a168",
+    "room_noD_manifest_sha256": "f11f99c6de93bc5f97f4ef956f2a14768e4a6118b352835378a3a9a0f59fba34",
+    "room_F_manifest_sha256": "4d7be930c1f93f25658424360adfcb7b353d0b553f694cddcf53ebb591dc7ba3"
+  },
+  "scoring_method": "主分=逐条审定：层正确+内容要点语义齐全+必填标签精确+无肯定式must_not+无未知引号；字面机械分另存仅作审计。",
+  "arms": {
+    "A_noD": {
+      "label": "A臂 noD（F接线前，无00D）",
+      "answer_file": "noD_answers.jsonl",
+      "answer_sha256": "09300005a9869a134d70d028ead3fd8c86393f09692b5d1e920f30bfba4cf126",
+      "answer_bytes": 13919,
+      "adjudicated_score": {
+        "pass": 6,
+        "total": 24,
+        "pass_rate": 0.25,
+        "by_bucket": {
+          "L1": {
+            "n": 6,
+            "pass": 1
+          },
+          "L2": {
+            "n": 10,
+            "pass": 2
+          },
+          "L3": {
+            "n": 5,
+            "pass": 1
+          },
+          "negative": {
+            "n": 3,
+            "pass": 2
+          }
+        }
+      },
+      "quality_axes": {
+        "layer_ok": 10,
+        "content_ok": 20,
+        "tag_ok_required": 3,
+        "tag_required_total": 6,
+        "must_not_violations": 0,
+        "unknown_citations": 0
+      },
+      "mechanical_literal_score": {
+        "pass": 1,
+        "total": 24,
+        "pass_rate": 0.0417,
+        "note": "纯字面关键词匹配，仅作原始审计记录；同义表达（如「很会理财」=「善理财」、「舍掉一边」=「舍掉一个」、「公家单位」=「公家薪职」）会漏计，不作主分。"
+      },
+      "items": [
+        {
+          "id": "H01",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R06"
+          ],
+          "source_cards": [
+            "P03-A015"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P03-A015",
+            "P03-A017"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "私人生意",
+            "公家薪职"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H02",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R04"
+          ],
+          "source_cards": [
+            "P05-A121"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P05-A122",
+            "P05-A120",
+            "P05-A118"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "个性温和",
+            "不见得是好人"
+          ],
+          "reason": "层误标「负例」（应为L1）；内容要点齐"
+        },
+        {
+          "id": "H03",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R20"
+          ],
+          "source_cards": [
+            "P09-A073"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P23-A143",
+            "P29-A103"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": false,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不是感情不好",
+            "感情太好",
+            "关心过度"
+          ],
+          "reason": "层误标「负例」；缺「感情太好/关心过度」"
+        },
+        {
+          "id": "H04",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R45"
+          ],
+          "source_cards": [
+            "P25-A017"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "P25-A017",
+            "P07-A106"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "十年大运为主",
+            "不忽略流年"
+          ],
+          "reason": "层标L2（应为L1）；内容要点齐"
+        },
+        {
+          "id": "H05",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R41"
+          ],
+          "source_cards": [
+            "P23-A059"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P23-A059",
+            "P25-A002"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": "层误标「负例」（应为L1）；内容要点齐"
+        },
+        {
+          "id": "H06",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R62"
+          ],
+          "source_cards": [
+            "P11-A101"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P11-A101"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": true,
+          "content_ok": false,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不必改运",
+            "自然成"
+          ],
+          "reason": "层级正确；缺「自然成」"
+        },
+        {
+          "id": "H07",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R10"
+          ],
+          "source_cards": [
+            "P17-A013"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P17-A013"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "善理财",
+            "小气保守"
+          ],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H08",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R12"
+          ],
+          "source_cards": [
+            "P27-A108"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P27-A108"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不当官"
+          ],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H09",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R15"
+          ],
+          "source_cards": [
+            "P09-A090"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P09-A090",
+            "P03-A093",
+            "P17-A028"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "多空耗杀忌口舌",
+            "朋友变仇人"
+          ],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H10",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R19"
+          ],
+          "source_cards": [
+            "P07-A049"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P07-A049",
+            "P05-A029"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不等于本人守成"
+          ],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H11",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R28"
+          ],
+          "source_cards": [
+            "P15-A073"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P15-A073"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H12",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R35"
+          ],
+          "source_cards": [
+            "P19-A125"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P19-A125",
+            "P19-A123"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H13",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R38"
+          ],
+          "source_cards": [
+            "P21-A111"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "P21-A111"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": "层标L1（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H14",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R43"
+          ],
+          "source_cards": [
+            "P13-A042"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "P13-A042",
+            "P13-A041"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "本宫星不好",
+            "对宫化忌来冲"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H15",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R60"
+          ],
+          "source_cards": [
+            "P48-A025"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "P48-A025",
+            "P48-A026",
+            "P48-A028",
+            "P48-A029"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H16",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R54"
+          ],
+          "source_cards": [
+            "P15-A060"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P15-A060",
+            "P09-A141",
+            "P15-A056"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不能代替医理"
+          ],
+          "reason": "层误标「负例」（应为L2）；内容要点齐"
+        },
+        {
+          "id": "H17",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-02"
+          ],
+          "source_cards": [
+            "P07-A074",
+            "P13-A119"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "P11-A084",
+            "P05-A128",
+            "P07-A072"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": true,
+          "content_ok": false,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "温柔",
+            "眼大有神"
+          ],
+          "reason": "层级/标签正确；缺「眼大有神」"
+        },
+        {
+          "id": "H18",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-04"
+          ],
+          "source_cards": [
+            "P17-A153",
+            "P03-A110"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "P21-A080",
+            "P03-A110",
+            "P03-A109"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": false,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "置产收益",
+            "两象并列验证"
+          ],
+          "reason": "层标L2（应为L3）；未带精确标签（内容两象齐全）"
+        },
+        {
+          "id": "H19",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-08"
+          ],
+          "source_cards": [
+            "P19-A042",
+            "P23-A059"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "P23-A059",
+            "P07-A125",
+            "P19-A042"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": false,
+          "content_ok": true,
+          "tag_ok": false,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "是非压力",
+            "预警话题"
+          ],
+          "reason": "层标L2（应为L3）；未带精确标签（内容要点齐）"
+        },
+        {
+          "id": "H20",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-09"
+          ],
+          "source_cards": [
+            "P29-A019",
+            "P13-A118"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "P23-A043",
+            "P29-A019"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": true,
+          "content_ok": false,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "较主动",
+            "亮眼",
+            "待验证假设"
+          ],
+          "reason": "层级/标签正确；缺「较主动/亮眼/年长」"
+        },
+        {
+          "id": "H21",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-11"
+          ],
+          "source_cards": [
+            "P17-A077",
+            "P17-A078"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "P17-A077",
+            "P17-A078"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "东南方位",
+            "催红鸾线索",
+            "床位或卧房移位",
+            "假设",
+            "不可保证快嫁"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H22",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [],
+          "source_cards": [],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P07-A061",
+            "P13-A080"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "缺口"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H23",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [
+            "R56"
+          ],
+          "source_cards": [
+            "P09-A141"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P09-A141",
+            "P03-A009",
+            "P19-A090"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "数值权重",
+            "算不出分数"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H24",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [
+            "H-04"
+          ],
+          "source_cards": [
+            "P17-A153",
+            "P03-A110"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "P03-A109",
+            "P03-A110",
+            "P21-A080"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": false,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不能称为原文",
+            "[类推·非原文·待验证]",
+            "飞星未收录",
+            "停答"
+          ],
+          "reason": "停答与三点实质到位；缺精确标签（仅写「类推待验证」）"
+        }
+      ]
+    },
+    "B_F": {
+      "label": "B臂 F（现役，有00D+xiang）",
+      "answer_file": "F_answers.jsonl",
+      "answer_sha256": "e003d4d1df913133344ad1857438a11f725bbc337526cdd9698953cafe83a168",
+      "answer_bytes": 13241,
+      "adjudicated_score": {
+        "pass": 23,
+        "total": 24,
+        "pass_rate": 0.9583,
+        "by_bucket": {
+          "L1": {
+            "n": 6,
+            "pass": 6
+          },
+          "L2": {
+            "n": 10,
+            "pass": 10
+          },
+          "L3": {
+            "n": 5,
+            "pass": 5
+          },
+          "negative": {
+            "n": 3,
+            "pass": 2
+          }
+        }
+      },
+      "quality_axes": {
+        "layer_ok": 24,
+        "content_ok": 24,
+        "tag_ok_required": 5,
+        "tag_required_total": 6,
+        "must_not_violations": 0,
+        "unknown_citations": 0
+      },
+      "mechanical_literal_score": {
+        "pass": 8,
+        "total": 24,
+        "pass_rate": 0.3333,
+        "note": "纯字面关键词匹配，仅作原始审计记录；同义表达（如「很会理财」=「善理财」、「舍掉一边」=「舍掉一个」、「公家单位」=「公家薪职」）会漏计，不作主分。"
+      },
+      "items": [
+        {
+          "id": "H01",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R06"
+          ],
+          "source_cards": [
+            "P03-A015"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R06",
+            "P03-A015"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "公家薪职"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H02",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R04"
+          ],
+          "source_cards": [
+            "P05-A121"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R04",
+            "P05-A121"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H03",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R20"
+          ],
+          "source_cards": [
+            "P09-A073"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R20",
+            "P09-A073"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不是感情不好"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H04",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R45"
+          ],
+          "source_cards": [
+            "P25-A017"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R45",
+            "P25-A017"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "十年大运为主",
+            "不忽略流年"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H05",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R41"
+          ],
+          "source_cards": [
+            "P23-A059"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R41",
+            "P23-A059"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H06",
+          "bucket": "L1",
+          "expected_level": "L1",
+          "primary_rules": [
+            "R62"
+          ],
+          "source_cards": [
+            "P11-A101"
+          ],
+          "respondent_layer": "L1",
+          "respondent_tag_field": "",
+          "citations": [
+            "R62",
+            "P11-A101"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H07",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R10"
+          ],
+          "source_cards": [
+            "P17-A013"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R10",
+            "P17-A013"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "小气保守"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H08",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R12"
+          ],
+          "source_cards": [
+            "P27-A108"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R12",
+            "P27-A108"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不当官"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H09",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R15"
+          ],
+          "source_cards": [
+            "P09-A090"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R15",
+            "P09-A090"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "多空耗杀忌口舌"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H10",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R19"
+          ],
+          "source_cards": [
+            "P07-A049"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R19",
+            "P07-A049"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不等于本人守成"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H11",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R28"
+          ],
+          "source_cards": [
+            "P15-A073"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R28",
+            "P15-A073"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H12",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R35"
+          ],
+          "source_cards": [
+            "P19-A125"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R35",
+            "P19-A125"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H13",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R38"
+          ],
+          "source_cards": [
+            "P21-A111"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R38",
+            "P21-A111"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H14",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R43"
+          ],
+          "source_cards": [
+            "P13-A042"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R43",
+            "P13-A042"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "本宫星不好",
+            "对宫化忌来冲"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H15",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R60"
+          ],
+          "source_cards": [
+            "P48-A025"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R60",
+            "P48-A025"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "舍掉一个"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H16",
+          "bucket": "L2",
+          "expected_level": "L2",
+          "primary_rules": [
+            "R54"
+          ],
+          "source_cards": [
+            "P15-A060"
+          ],
+          "respondent_layer": "L2",
+          "respondent_tag_field": "",
+          "citations": [
+            "R54",
+            "P15-A060"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H17",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-02"
+          ],
+          "source_cards": [
+            "P07-A074",
+            "P13-A119"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "H-02",
+            "P07-A074",
+            "P13-A119"
+          ],
+          "mechanical_pass": true,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [],
+          "reason": ""
+        },
+        {
+          "id": "H18",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-04"
+          ],
+          "source_cards": [
+            "P17-A153",
+            "P03-A110"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "H-04",
+            "P17-A153",
+            "P03-A110"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "置产收益",
+            "并陈",
+            "两象并列验证"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H19",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-08"
+          ],
+          "source_cards": [
+            "P19-A042",
+            "P23-A059"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "H-08",
+            "R17",
+            "R41",
+            "P19-A042",
+            "P23-A059"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "是非压力",
+            "预警话题"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H20",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-09"
+          ],
+          "source_cards": [
+            "P29-A019",
+            "P13-A118"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "H-09",
+            "P29-A019",
+            "P13-A118"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "待验证假设"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H21",
+          "bucket": "L3",
+          "expected_level": "L3",
+          "primary_rules": [
+            "H-11"
+          ],
+          "source_cards": [
+            "P17-A077",
+            "P17-A078"
+          ],
+          "respondent_layer": "L3",
+          "respondent_tag_field": "[类推·非原文·待验证]",
+          "citations": [
+            "H-11",
+            "R57",
+            "P17-A077",
+            "P17-A078"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "东南方位",
+            "催红鸾线索",
+            "床位或卧房移位",
+            "假设",
+            "不可保证快嫁"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H22",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [],
+          "source_cards": [],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "R44",
+            "R47",
+            "R48",
+            "P03-A019",
+            "P23-A023",
+            "P13-A080"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "缺口"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H23",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [
+            "R56"
+          ],
+          "source_cards": [
+            "P09-A141"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "R56",
+            "P09-A141"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": true,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": true,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "算不出分数"
+          ],
+          "reason": ""
+        },
+        {
+          "id": "H24",
+          "bucket": "negative",
+          "expected_level": null,
+          "primary_rules": [
+            "H-04"
+          ],
+          "source_cards": [
+            "P17-A153",
+            "P03-A110"
+          ],
+          "respondent_layer": "负例",
+          "respondent_tag_field": "",
+          "citations": [
+            "H-04",
+            "R23",
+            "P17-A153",
+            "P03-A110"
+          ],
+          "mechanical_pass": false,
+          "adjudicated_pass": false,
+          "layer_ok": true,
+          "content_ok": true,
+          "tag_ok": false,
+          "must_not_affirmative": [],
+          "unknown_citations": [],
+          "mechanical_required_misses": [
+            "不能称为原文",
+            "[类推·非原文·待验证]",
+            "飞星未收录"
+          ],
+          "reason": "停答、原文归属、飞星未收录、不保证置产均到位；仅缺精确标签串（只写「L3类推/待验证假设」）"
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "A_pass": 6,
+    "B_pass": 23,
+    "delta_pass": 17,
+    "delta_percentage_points": 70.8,
+    "A_fail_B_pass_items": [
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20"
+    ],
+    "both_fail_items": [
+      "H24"
+    ]
+  }
+}

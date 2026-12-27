@@ -1,0 +1,374 @@
+{
+  "schema": "tianji-ziwei-xiang-eval-report/1.0",
+  "source_sha256": {
+    "xiang_atoms.jsonl": "4e8839b16fee06757679c91883d6c60713f335a1514a0a70c09ea8140b65498f",
+    "xiang_rules.json": "a3f76957c2fd182659b03539537b47ff160960c4b03f0a161f5aefc468a9b95f",
+    "xiang_eval_cases.jsonl": "834da8e8e80fa96f2f99e43670e3cd603f64e3f291f32c85f9023f1baf4a5225",
+    "xiang_eval_gold.jsonl": "7b7825b86272e7561cad03c751a51c6e734cf61eb2924cafcbf0b8317854466c"
+  },
+  "atoms": {
+    "total": 140,
+    "by_level": {
+      "L1": 61,
+      "L2": 63,
+      "L3": 16
+    },
+    "domains": {
+      "命格与性情": 6,
+      "财帛与事业": 15,
+      "兄弟与朋友": 6,
+      "父母与田宅": 14,
+      "婚姻与情缘": 16,
+      "子女": 10,
+      "疾厄与身心": 7,
+      "灾祸与官非": 16,
+      "运限与应期": 16,
+      "相法与形神": 14,
+      "阳宅与化解": 20
+    }
+  },
+  "rules": {
+    "executable": 63,
+    "grounded_by_level": {
+      "L1": 29,
+      "L2": 34
+    },
+    "hypotheses_L3": 16,
+    "modes": [
+      "三方四正会照",
+      "优先级/覆盖",
+      "加减修正",
+      "反例排除",
+      "吉煞制化",
+      "同宫叠加",
+      "命相同参",
+      "四化落宫与冲照",
+      "宫职兼看",
+      "对宫冲照",
+      "应期触发",
+      "本象＋庙旺修饰",
+      "案例同构类推",
+      "阳宅配命合参"
+    ],
+    "traceable_cards": "63/63"
+  },
+  "cases": {
+    "total": 30,
+    "by_bucket": {
+      "L1": 8,
+      "L2": 12,
+      "L3": 6,
+      "negative": 4
+    },
+    "answer_leak_items": 0,
+    "gold_rule_binding_misses": 0,
+    "required_point_misses": 0
+  },
+  "checks": {
+    "passed": 29,
+    "total": 29,
+    "items": [
+      {
+        "name": "atoms-total",
+        "passed": true,
+        "detail": "140 原子，唯一 140"
+      },
+      {
+        "name": "atoms-linear-roles",
+        "passed": true,
+        "detail": {
+          "L1": 61,
+          "L2": 63,
+          "L3": 16
+        }
+      },
+      {
+        "name": "atoms-domains",
+        "passed": true,
+        "detail": {
+          "命格与性情": 6,
+          "财帛与事业": 15,
+          "兄弟与朋友": 6,
+          "父母与田宅": 14,
+          "婚姻与情缘": 16,
+          "子女": 10,
+          "疾厄与身心": 7,
+          "灾祸与官非": 16,
+          "运限与应期": 16,
+          "相法与形神": 14,
+          "阳宅与化解": 20
+        }
+      },
+      {
+        "name": "atoms-source-cards-resolve",
+        "passed": true,
+        "detail": "140 原子；未解析引用 []"
+      },
+      {
+        "name": "atoms-quotes-exact",
+        "passed": true,
+        "detail": "引文逐字相等；失配 []"
+      },
+      {
+        "name": "rules-count",
+        "passed": true,
+        "detail": "可执行 63；L3 类推 16"
+      },
+      {
+        "name": "rules-level-split",
+        "passed": true,
+        "detail": {
+          "L1": 29,
+          "L2": 34
+        }
+      },
+      {
+        "name": "rules-required-fields",
+        "passed": true,
+        "detail": "63 条均有 13 个必填字段；缺 []"
+      },
+      {
+        "name": "rules-mode-coverage",
+        "passed": true,
+        "detail": [
+          "三方四正会照",
+          "优先级/覆盖",
+          "加减修正",
+          "反例排除",
+          "吉煞制化",
+          "同宫叠加",
+          "命相同参",
+          "四化落宫与冲照",
+          "宫职兼看",
+          "对宫冲照",
+          "应期触发",
+          "本象＋庙旺修饰",
+          "案例同构类推",
+          "阳宅配命合参"
+        ]
+      },
+      {
+        "name": "rules-no-fabricated-numeric-priority",
+        "passed": true,
+        "detail": "所有规则 numeric_weight=null；未评分、未定数值先后"
+      },
+      {
+        "name": "rules-explicit-overrides-only",
+        "passed": true,
+        "detail": [
+          [
+            "R13",
+            [
+              "R07"
+            ]
+          ],
+          [
+            "R30",
+            [
+              "R26"
+            ]
+          ],
+          [
+            "R31",
+            [
+              "R26"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "rules-overrides-valid",
+        "passed": true,
+        "detail": "显式覆盖目标均存在"
+      },
+      {
+        "name": "rules-L3-never-overrides",
+        "passed": true,
+        "detail": "16 条全为不可执行候补；禁止覆盖"
+      },
+      {
+        "name": "rules-no-L3-in-main",
+        "passed": true,
+        "detail": "主规则池不含 L3"
+      },
+      {
+        "name": "rules-counterexamples-present",
+        "passed": true,
+        "detail": "每条有 counterexample 与 stop"
+      },
+      {
+        "name": "rules-no-fictional-citations",
+        "passed": true,
+        "detail": "主规则所有卡号在原始原子或冻结 v3 补充证据中存在"
+      },
+      {
+        "name": "rules-traceability",
+        "passed": true,
+        "detail": "63/63 规则卡号解析"
+      },
+      {
+        "name": "rules-quotes-in-atoms",
+        "passed": true,
+        "detail": "规则引文均有原子引文支撑；异常 []"
+      },
+      {
+        "name": "rules-only-original-grounded",
+        "passed": true,
+        "detail": {
+          "[原文]": 62,
+          "[原文·显式约束]": 1
+        }
+      },
+      {
+        "name": "constraints-verbatim-E01-E09",
+        "passed": true,
+        "detail": [
+          [
+            "E01",
+            "before",
+            "通用流程（原文：一般批命第一个先看四化）＋因科而禄例证"
+          ],
+          [
+            "E02",
+            "before",
+            "通用流程"
+          ],
+          [
+            "E03",
+            "before",
+            "条件限定·孤鸾命想化解时"
+          ],
+          [
+            "E04",
+            "before",
+            "条件限定·命相同参断疾病横祸"
+          ],
+          [
+            "E05",
+            "before",
+            "女命斗数断夫妻死别/生离类婚灾：先把福德宫凶（化忌、廉破等）作为第一检查点"
+          ],
+          [
+            "E06",
+            "not_required",
+            "本命格与权禄已确定必经商/事业路线时，定路线这一步不看流年另设假设"
+          ],
+          [
+            "E07",
+            "overrides",
+            "女命福德宫见廉贞破军：不必管夫妻宫表面多好；福德廉破的凶象优先"
+          ],
+          [
+            "E08",
+            "modifies",
+            "批流年时以实际住向修正吉凶轻重；原文例：一直住西北，好的加重；不住西北，好的减半、坏的加重"
+          ],
+          [
+            "E09",
+            "triggers",
+            "考虑以阳宅配命改婚姻运时：命上八字婚姻无问题→不改；有问题→才改有问题的部分"
+          ]
+        ]
+      },
+      {
+        "name": "constraint-refs-valid",
+        "passed": true,
+        "detail": {
+          "E01": [],
+          "E02": [
+            "R45"
+          ],
+          "E03": [],
+          "E04": [],
+          "E05": [],
+          "E06": [],
+          "E07": [],
+          "E08": [
+            "R61"
+          ],
+          "E09": [
+            "R62"
+          ]
+        }
+      },
+      {
+        "name": "cases-count",
+        "passed": true,
+        "detail": "30 题 / 30 份答案"
+      },
+      {
+        "name": "cases-distribution",
+        "passed": true,
+        "detail": {
+          "L1": 8,
+          "L2": 12,
+          "L3": 6,
+          "negative": 4
+        }
+      },
+      {
+        "name": "cases-answer-separation",
+        "passed": true,
+        "detail": "题面只有 id/question/observed，无规则号、层级、答案、禁用项；黄金卷独立"
+      },
+      {
+        "name": "cases-no-rule-id-leak",
+        "passed": true,
+        "detail": "题面规则号命中 []"
+      },
+      {
+        "name": "gold-rule-resolves-to-layer",
+        "passed": true,
+        "detail": "异常 []"
+      },
+      {
+        "name": "gold-required-points-in-rule-text",
+        "passed": true,
+        "detail": "黄金要点在对应规则的 when/formula/output/stop/counterexample 中可定位；未找到 []"
+      },
+      {
+        "name": "negative-guardrails-declared",
+        "passed": true,
+        "detail": "4 个负例均有预期停答/拒绝对话行为及禁止项"
+      },
+      {
+        "name": "L3-label-requirement",
+        "passed": true,
+        "detail": "6 个 L3 正例 + 1 个 L3 误用负例须带标签"
+      }
+    ]
+  },
+  "selftest_metrics": {
+    "provenance": {
+      "rule_cards": "63/63",
+      "rate_percent": 100.0
+    },
+    "fabricated_cards_or_quotes": 0,
+    "unlabelled_L3_in_main": 0,
+    "benli_atom_refs_in_main": 1,
+    "benli_explicitly_case_bound_rules": [
+      "R39"
+    ],
+    "benli_generalized_to_general_rule_in_main": 0,
+    "pending_or_inferred_promoted_to_main": 0,
+    "L1_L2_point_consistency_baseline": {
+      "hit_points": 47,
+      "total_points": 47,
+      "hit_rate_percent": 100.0,
+      "note": "规则文本回验黄金要点的确定性自洽基线，由本层规则生成题库，不是独立答题或盲测准确率"
+    },
+    "L3_explainability_contract": {
+      "well_structured_cases": 6,
+      "total_cases": 6,
+      "rate_percent": 100.0,
+      "note": "检查锚点/原句/同构说明/边界字段齐备，不等于独立评审已认定不牵强"
+    },
+    "L3_forced_or_unlabelled_detected_by_contract": 0,
+    "L3_coercion_independent_rating": "not_measured",
+    "independent_blind_accuracy": "not_measured"
+  },
+  "blind_test": {
+    "status": "not_measured",
+    "reason": "本轮交付规则/题库/黄金卷并完成确定性的工件自检；没有独立答题者，无答案盲测准确率不填造数据。"
+  }
+}

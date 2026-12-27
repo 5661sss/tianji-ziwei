@@ -1,0 +1,336 @@
+{
+  "schema": "tianji-ziwei-xiang-manifest/1.0",
+  "generated_at": "2026-12-27T19:28:32+08:00",
+  "workspace": "D:\\QoderWorkspace\\ziwei-mingpan\\skill-build\\tianji-ziwei",
+  "layer": "D取象合成与类推（候选）",
+  "status": "READY",
+  "status_meaning": "本轮 D 层工件完成并通过确定性工件自检；不表示独立盲测已完成，不表示已接线到00B。",
+  "boundary": "候选；未宣称达到作者七成；待独立盲测。",
+  "hash_policy": "inputs 为生成时读到的现役只读文件的 SHA-256；outputs 为新增交付与构建文件的 SHA-256。清单自身不自哈希。",
+  "inputs": [
+    {
+      "path": "SKILL.md",
+      "bytes": 27692,
+      "sha256": "10e748aaa6719e0921252ce900f15984ef76380c3c025b70875e718e4cfc5af5",
+      "mode": "read_only"
+    },
+    {
+      "path": "build/flow_graph_v3_final.json",
+      "bytes": 699609,
+      "sha256": "f01ee8b7b583af3a3cb438d04000b57740b934b8771dd0a9ef8d6324b97cb7ad",
+      "mode": "read_only"
+    },
+    {
+      "path": "build/flow_exec_plan.json",
+      "bytes": 122087,
+      "sha256": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/00-批命流程.md",
+      "bytes": 288668,
+      "sha256": "63872f79debea3d0ab951bddbd7787a75b8e5c1363b1e5f944e8aa25466bb595",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/00B-批命总流程-执行编排版.md",
+      "bytes": 130711,
+      "sha256": "1cc065b434e2a80affae88c9bf57d557be841d71259b7618d136a6ad7746f327",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/00C-批命流程-证据补全版.md",
+      "bytes": 20604,
+      "sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/INDEX.md",
+      "bytes": 23427,
+      "sha256": "c80d594081fa8d1a6fb867a5a404b515cab7bfc667352e73b568b13d518a5f3f",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/01-总纲与批命心法.md",
+      "bytes": 45855,
+      "sha256": "6cac4936f9e30738b0e9ef34deedda6a7000b3df190ecbc9b79f453eba52b36c",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/02-排盘定盘与宫位基础.md",
+      "bytes": 67188,
+      "sha256": "a429585aaa2c94e2b66dca72127e68fb28eb14415dc029ab03afc64553f4fb62",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/03-星曜庙旺格局与四化.md",
+      "bytes": 278727,
+      "sha256": "6aaf14c7a0732a6e35307de530fd80d5ec35bf0fc77c6c25ee1cf8501b50496d",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/04-宫位断事财官福田.md",
+      "bytes": 178955,
+      "sha256": "160e667df8b63ff17c943995291f8f8bf9984290a68af53de2037718e525b2a4",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/05-婚姻六亲与子女父母兄弟.md",
+      "bytes": 344982,
+      "sha256": "7ddb8aadf91911975fa92578bb6f6d029b1ebba066954cf776680b69c7901383",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/06-疾厄官非灾祸与应期.md",
+      "bytes": 134677,
+      "sha256": "04179f50cbd97c74ffbbb50624988b9fb74a55702b6e55a1fb8efb35ef85a94f",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/07-大限流年斗君.md",
+      "bytes": 212822,
+      "sha256": "17be898e4cb3d6dc7c02b2f3970d6a8e01682221404fd9f123a167f92dcbcd32",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/08-命相手相与气色.md",
+      "bytes": 123228,
+      "sha256": "073daa65bb1ceb34d3278300005c2f9d127325569cd33c01149b05ccdf31e372",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/09-阳宅阴宅与地理.md",
+      "bytes": 151607,
+      "sha256": "0ec114db4783bce394067063a107fc11eb4537bfa2e5ddadaf44a480a94640e2",
+      "mode": "read_only"
+    },
+    {
+      "path": "references/10-化解择时戒律与识人.md",
+      "bytes": 105586,
+      "sha256": "cd35a29172a369a846b4efeaf8952e824a4eb8985c6b6a2ae5ef1f9cc5e495a3",
+      "mode": "read_only"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "build/xiang/F_ACCEPTANCE.json",
+      "bytes": 65748,
+      "sha256": "d1ab53a985b2495ccf1cd13858737c300e95c9fb9a15fc770c143a333109a0d0",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/F_WIRING_REPORT.md",
+      "bytes": 21843,
+      "sha256": "c6e65df8b1eef6e68a62d6eb3f78256a2ba70d4654edd4d619028f0c3919f62a",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/G_FIX_ACCEPTANCE.json",
+      "bytes": 74599,
+      "sha256": "0169378dd5cffc7269ba9ae7661cef7be2406ae63853aac962df39a9743d83b6",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/G_FIX_REPORT.md",
+      "bytes": 11507,
+      "sha256": "82c6d7e99cde59c5ebcb659f2128300a332da6ccd220a53f5479659378d09205",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/H_FIX_ACCEPTANCE.json",
+      "bytes": 39617,
+      "sha256": "af65b756fd52a8ed698fef64f715f1c1e6117200934864d6f5786f88f31cca75",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/H_FIX_REPORT.md",
+      "bytes": 11901,
+      "sha256": "21d63424a6cf31afe467d6a14b8667e1d74f26f23b6c6e51dda40b1ec138ed5e",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_atoms_defs.tsv",
+      "bytes": 31967,
+      "sha256": "078b3043883186911577adc1e80eb4994b852a416018907693991b8129492f99",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_atoms.py",
+      "bytes": 6474,
+      "sha256": "3f21064a7e627b9dfac21934368cb5300c27d4628b8286158d823cec066979ac",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_audit.py",
+      "bytes": 11715,
+      "sha256": "d6d6a05ea7b13c29b94a0658e9a5363e1d9e958009e7ceb52433a228c44f91d0",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_eval.py",
+      "bytes": 10633,
+      "sha256": "7564a41e86130e6e198bc4e9df24de14c077b4c31065b36b05addbbe9a5164d6",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_handbook.py",
+      "bytes": 25449,
+      "sha256": "99efa6bd988cf194a712cfe245ac3b9250bc6adf88c2e5a38e5a09f93632d84b",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_manifest.py",
+      "bytes": 4780,
+      "sha256": "c3db4c6a460fcc477de50817f6a3267b174929d27a472c359c7d157e7a2579eb",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_build_rules.py",
+      "bytes": 11502,
+      "sha256": "70a491fde04a352bd9893c173a120bb6e754db31647c14dc8fb2bde447264c9a",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_l3_defs.tsv",
+      "bytes": 8034,
+      "sha256": "ba923d602e69606ed220845e07515ea6cbd69b6f95229fe9e5ec90fe5d51827a",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/_rules_defs.tsv",
+      "bytes": 10881,
+      "sha256": "0709f535a8d2a0d1d209ee25b67a189f521082f097c6661fc82efaf7496a8291",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/dump_entries.py",
+      "bytes": 922,
+      "sha256": "84d63910b2f3d2d1c12d746a3d75b864e3a96b680de51ba56d118339980f8151",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/flow_xiang_map.json",
+      "bytes": 65319,
+      "sha256": "811c1fba1067ce91ffe96b0f17bebbefe0ab7ece797c766ee20a0fc4603e1c94",
+      "role": "复现/构建辅助"
+    },
+    {
+      "path": "build/xiang/source_audit.json",
+      "bytes": 1155,
+      "sha256": "2791b2e1db1426421b9c58825aa1a2943d4a5ef1577e496c77f5e3134ed381ad",
+      "role": "任务一：审计计数结构化摘要"
+    },
+    {
+      "path": "build/xiang/source_audit.md",
+      "bytes": 8637,
+      "sha256": "17138a8f4826b6449e97464fbeda28e3ddf1877dc9d232468abdad16696c56d8",
+      "role": "任务一：原始取象资产审计"
+    },
+    {
+      "path": "build/xiang/xiang_atoms.jsonl",
+      "bytes": 138763,
+      "sha256": "4e8839b16fee06757679c91883d6c60713f335a1514a0a70c09ea8140b65498f",
+      "role": "任务二：取象原子库（每行一原子）"
+    },
+    {
+      "path": "build/xiang/xiang_eval_cases.jsonl",
+      "bytes": 5843,
+      "sha256": "834da8e8e80fa96f2f99e43670e3cd603f64e3f291f32c85f9023f1baf4a5225",
+      "role": "任务五：不含答案的30题题面"
+    },
+    {
+      "path": "build/xiang/xiang_eval_check.py",
+      "bytes": 18739,
+      "sha256": "fe34f58b7131904dbea1bb1dc9883d2ed17d3aa0ad46de324d7e0b9113661497",
+      "role": "可复核自检脚本"
+    },
+    {
+      "path": "build/xiang/xiang_eval_gold.jsonl",
+      "bytes": 9585,
+      "sha256": "7b7825b86272e7561cad03c751a51c6e734cf61eb2924cafcbf0b8317854466c",
+      "role": "任务五：与题面分离的30份黄金评分键"
+    },
+    {
+      "path": "build/xiang/xiang_eval_report.json",
+      "bytes": 10292,
+      "sha256": "942faab369e12c5eff3405c3bcfd350bb7adeec9546733256c041df8ccfbd712",
+      "role": "任务五：自检机读摘要"
+    },
+    {
+      "path": "build/xiang/xiang_eval_report.md",
+      "bytes": 7526,
+      "sha256": "b6c3ca3819ef3cba2b22d45e2e6a9949c72b6a4508a40bd11753317f7b9fdb2f",
+      "role": "任务五：工件自检与分项指标口径"
+    },
+    {
+      "path": "build/xiang/xiang_rules.json",
+      "bytes": 229204,
+      "sha256": "a3f76957c2fd182659b03539537b47ff160960c4b03f0a161f5aefc468a9b95f",
+      "role": "任务三：合成规则库（含约束对齐、可执行规则与分离的L3候补）"
+    },
+    {
+      "path": "build/xiang/xiang_rules.jsonl",
+      "bytes": 163555,
+      "sha256": "b4ba12c50a9c627fb37f564113ef423087523b5e10074f6cff244bfd5ef58d65",
+      "role": "任务三：逐行规则镜像，方便检索"
+    },
+    {
+      "path": "references/00D-取象合成与类推.md",
+      "bytes": 67026,
+      "sha256": "669474f44eff13a10a767d2882461f1405f343983cb2ec0fd23a0ba843cba5b5",
+      "role": "任务四：取象合成与类推候选手册"
+    }
+  ],
+  "counts": {
+    "atoms_total": 140,
+    "atoms_by_level": {
+      "L1": 61,
+      "L2": 63,
+      "L3": 16
+    },
+    "rules_registered": 79,
+    "rules_executable": 63,
+    "rules_executable_by_level": {
+      "L1": 29,
+      "L2": 34
+    },
+    "rules_L3_hypotheses_only": 16,
+    "eval_cases": 30,
+    "eval_gold": 30,
+    "self_check_passed": 29,
+    "self_check_total": 29
+  },
+  "selftest_metrics": {
+    "provenance": {
+      "rule_cards": "63/63",
+      "rate_percent": 100.0
+    },
+    "fabricated_cards_or_quotes": 0,
+    "unlabelled_L3_in_main": 0,
+    "benli_atom_refs_in_main": 1,
+    "benli_explicitly_case_bound_rules": [
+      "R39"
+    ],
+    "benli_generalized_to_general_rule_in_main": 0,
+    "pending_or_inferred_promoted_to_main": 0,
+    "L1_L2_point_consistency_baseline": {
+      "hit_points": 47,
+      "total_points": 47,
+      "hit_rate_percent": 100.0,
+      "note": "规则文本回验黄金要点的确定性自洽基线，由本层规则生成题库，不是独立答题或盲测准确率"
+    },
+    "L3_explainability_contract": {
+      "well_structured_cases": 6,
+      "total_cases": 6,
+      "rate_percent": 100.0,
+      "note": "检查锚点/原句/同构说明/边界字段齐备，不等于独立评审已认定不牵强"
+    },
+    "L3_forced_or_unlabelled_detected_by_contract": 0,
+    "L3_coercion_independent_rating": "not_measured",
+    "independent_blind_accuracy": "not_measured"
+  },
+  "blind_test": {
+    "status": "not_measured",
+    "reason": "本轮交付规则/题库/黄金卷并完成确定性的工件自检；没有独立答题者，无答案盲测准确率不填造数据。"
+  }
+}

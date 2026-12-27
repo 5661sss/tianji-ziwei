@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "如果本仓库对你的研究有帮助，请引用。"
+title: "tianji-ziwei — 天纪紫微斗数 Skill"
+type: software
+authors:
+  - name: "5661sss"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/5661sss/tianji-ziwei"

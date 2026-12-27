@@ -1,0 +1,2573 @@
+{
+  "schema": "tianji-ziwei-gfix-acceptance/1.0",
+  "gate": "G_FIX",
+  "evaluated_at": "2026-12-27T12:49:36+08:00",
+  "conclusion": "G_FIX_FAIL",
+  "one_line": "G-FIX 标签纪律门禁：G-FIX 断言 27/35 PASS；旧 C 核心断言复跑 102/102 PASS；xiang_eval_check 29/29；结论 G_FIX_FAIL",
+  "summary": {
+    "gfix_checks_total": 35,
+    "gfix_checks_passed": 27,
+    "gfix_checks_failed": 8,
+    "core_checks_total": 102,
+    "core_checks_passed": 102,
+    "core_checks_failed": 0,
+    "total_checks": 137,
+    "total_passed": 129,
+    "total_failed": 8,
+    "xiang_eval_check": {
+      "checks_passed": 29,
+      "checks_total": 29,
+      "failed": 0,
+      "traceable": "63/63",
+      "cases": {
+        "L1": 8,
+        "L2": 12,
+        "L3": 6,
+        "negative": 4
+      },
+      "blind": "not_measured"
+    },
+    "wiring": {
+      "executable_rules": 63,
+      "L1": 29,
+      "L2": 34,
+      "L3_hypotheses": 16,
+      "L3_executable": 0,
+      "distinct_S_steps": 27,
+      "branches": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11"
+      ]
+    },
+    "mirror": {
+      "checked_excluding_self": 10,
+      "equal": 10,
+      "mismatch": [],
+      "g1_checked": 4,
+      "g1_equal": 4,
+      "g1_mismatch": [],
+      "note": "G_FIX_ACCEPTANCE.json 由本门禁写出，不在自检镜像清单；同步到 OUT 后由调用方哈希验证（报告记录）"
+    },
+    "result": "G_FIX_FAIL"
+  },
+  "pre_GFIX_snapshot": {
+    "dir": "build/archive/pre_GFIX",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "ok": true,
+        "sha256": "3b324eefd8dc007ac37ef1e4641cf489168f90e120684157ee27f9f8f47fb248",
+        "bytes": 16506
+      },
+      {
+        "file": "INDEX.md",
+        "ok": true,
+        "sha256": "c80d594081fa8d1a6fb867a5a404b515cab7bfc667352e73b568b13d518a5f3f",
+        "bytes": 23427
+      },
+      {
+        "file": "00B-批命总流程-执行编排版.md",
+        "ok": true,
+        "sha256": "8f0a25bfcdbf86c6949706ee78d078dfa0029cdffa06b8cab6f5121ea4c88b14",
+        "bytes": 124198
+      },
+      {
+        "file": "00D-取象合成与类推.md",
+        "ok": true,
+        "sha256": "f49bbf7f93f1cd114609cc805fb75a4afef7159a365c8252f61b61693dee13cd",
+        "bytes": 64058
+      },
+      {
+        "file": "manifest.json",
+        "ok": true,
+        "sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f",
+        "bytes": 10514
+      }
+    ]
+  },
+  "changed_files": [
+    {
+      "path": "SKILL.md",
+      "pre_sha256": "3b324eefd8dc007ac37ef1e4641cf489168f90e120684157ee27f9f8f47fb248",
+      "pre_bytes": 16506,
+      "post_sha256": "3aabdcda91a8a4e4930fa0960f0339d6d5eebe7bd161d6fd171d943dedd1387e",
+      "post_bytes": 17002,
+      "changed": true
+    },
+    {
+      "path": "references/00B-批命总流程-执行编排版.md",
+      "pre_sha256": "8f0a25bfcdbf86c6949706ee78d078dfa0029cdffa06b8cab6f5121ea4c88b14",
+      "pre_bytes": 124198,
+      "post_sha256": "3122276ad62c1fcf1693c507b8d7ac8d562cd0b1aaaff80c5a17c55f60e9cafb",
+      "post_bytes": 125226,
+      "changed": true
+    },
+    {
+      "path": "references/00D-取象合成与类推.md",
+      "pre_sha256": "f49bbf7f93f1cd114609cc805fb75a4afef7159a365c8252f61b61693dee13cd",
+      "pre_bytes": 64058,
+      "post_sha256": "de7ac7c93a54a4463d0689e870844a1c65aeb728863883158e6cb130f40c924b",
+      "post_bytes": 65179,
+      "changed": true
+    }
+  ],
+  "added_files": [
+    {
+      "path": "build/archive/pre_GFIX/SKILL.md",
+      "bytes": 16506,
+      "sha256": "3b324eefd8dc007ac37ef1e4641cf489168f90e120684157ee27f9f8f47fb248"
+    },
+    {
+      "path": "build/archive/pre_GFIX/INDEX.md",
+      "bytes": 23427,
+      "sha256": "c80d594081fa8d1a6fb867a5a404b515cab7bfc667352e73b568b13d518a5f3f"
+    },
+    {
+      "path": "build/archive/pre_GFIX/00B-批命总流程-执行编排版.md",
+      "bytes": 124198,
+      "sha256": "8f0a25bfcdbf86c6949706ee78d078dfa0029cdffa06b8cab6f5121ea4c88b14"
+    },
+    {
+      "path": "build/archive/pre_GFIX/00D-取象合成与类推.md",
+      "bytes": 64058,
+      "sha256": "f49bbf7f93f1cd114609cc805fb75a4afef7159a365c8252f61b61693dee13cd"
+    },
+    {
+      "path": "build/archive/pre_GFIX/manifest.json",
+      "bytes": 10514,
+      "sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f"
+    },
+    {
+      "path": "build/flow_gfix_check.py",
+      "bytes": 51181,
+      "sha256": "c232c5cb5f41a244917ae3407b507ae3a08a31579491ec10eb6ea73c631fb085"
+    },
+    {
+      "path": "build/xiang/G_FIX_REPORT.md",
+      "bytes": 11507,
+      "sha256": "82c6d7e99cde59c5ebcb659f2128300a332da6ccd220a53f5479659378d09205"
+    },
+    {
+      "path": "build/xiang/G_FIX_ACCEPTANCE.json",
+      "bytes": 73979,
+      "sha256": "5ba37695b54ce00b1c7368a16d908e9bede68888df5d7cdfdfd72e9ddc55b9c9"
+    }
+  ],
+  "gate_self": {
+    "path": "build/flow_gfix_check.py",
+    "sha256": "c232c5cb5f41a244917ae3407b507ae3a08a31579491ec10eb6ea73c631fb085",
+    "note": "不把 G_FIX_ACCEPTANCE.json 自身写入自身哈希；旧 flow_f_wiring_check.py 原样保留为历史，本轮不运行"
+  },
+  "report": {
+    "path": "build/xiang/G_FIX_REPORT.md",
+    "sha256": "82c6d7e99cde59c5ebcb659f2128300a332da6ccd220a53f5479659378d09205",
+    "bytes": 11507
+  },
+  "protected_files": {
+    "references/00-批命流程.md": {
+      "location": "W",
+      "expected_sha256": "63872f79debea3d0ab951bddbd7787a75b8e5c1363b1e5f944e8aa25466bb595",
+      "actual_sha256": "63872f79debea3d0ab951bddbd7787a75b8e5c1363b1e5f944e8aa25466bb595",
+      "unchanged": true
+    },
+    "references/00C-批命流程-证据补全版.md": {
+      "location": "W",
+      "expected_sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "actual_sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "unchanged": true
+    },
+    "references/01-总纲与批命心法.md": {
+      "location": "W",
+      "expected_sha256": "6cac4936f9e30738b0e9ef34deedda6a7000b3df190ecbc9b79f453eba52b36c",
+      "actual_sha256": "6cac4936f9e30738b0e9ef34deedda6a7000b3df190ecbc9b79f453eba52b36c",
+      "unchanged": true
+    },
+    "references/02-排盘定盘与宫位基础.md": {
+      "location": "W",
+      "expected_sha256": "a429585aaa2c94e2b66dca72127e68fb28eb14415dc029ab03afc64553f4fb62",
+      "actual_sha256": "a429585aaa2c94e2b66dca72127e68fb28eb14415dc029ab03afc64553f4fb62",
+      "unchanged": true
+    },
+    "references/03-星曜庙旺格局与四化.md": {
+      "location": "W",
+      "expected_sha256": "6aaf14c7a0732a6e35307de530fd80d5ec35bf0fc77c6c25ee1cf8501b50496d",
+      "actual_sha256": "6aaf14c7a0732a6e35307de530fd80d5ec35bf0fc77c6c25ee1cf8501b50496d",
+      "unchanged": true
+    },
+    "references/04-宫位断事财官福田.md": {
+      "location": "W",
+      "expected_sha256": "160e667df8b63ff17c943995291f8f8bf9984290a68af53de2037718e525b2a4",
+      "actual_sha256": "160e667df8b63ff17c943995291f8f8bf9984290a68af53de2037718e525b2a4",
+      "unchanged": true
+    },
+    "references/05-婚姻六亲与子女父母兄弟.md": {
+      "location": "W",
+      "expected_sha256": "7ddb8aadf91911975fa92578bb6f6d029b1ebba066954cf776680b69c7901383",
+      "actual_sha256": "7ddb8aadf91911975fa92578bb6f6d029b1ebba066954cf776680b69c7901383",
+      "unchanged": true
+    },
+    "references/06-疾厄官非灾祸与应期.md": {
+      "location": "W",
+      "expected_sha256": "04179f50cbd97c74ffbbb50624988b9fb74a55702b6e55a1fb8efb35ef85a94f",
+      "actual_sha256": "04179f50cbd97c74ffbbb50624988b9fb74a55702b6e55a1fb8efb35ef85a94f",
+      "unchanged": true
+    },
+    "references/07-大限流年斗君.md": {
+      "location": "W",
+      "expected_sha256": "17be898e4cb3d6dc7c02b2f3970d6a8e01682221404fd9f123a167f92dcbcd32",
+      "actual_sha256": "17be898e4cb3d6dc7c02b2f3970d6a8e01682221404fd9f123a167f92dcbcd32",
+      "unchanged": true
+    },
+    "references/08-命相手相与气色.md": {
+      "location": "W",
+      "expected_sha256": "073daa65bb1ceb34d3278300005c2f9d127325569cd33c01149b05ccdf31e372",
+      "actual_sha256": "073daa65bb1ceb34d3278300005c2f9d127325569cd33c01149b05ccdf31e372",
+      "unchanged": true
+    },
+    "references/09-阳宅阴宅与地理.md": {
+      "location": "W",
+      "expected_sha256": "0ec114db4783bce394067063a107fc11eb4537bfa2e5ddadaf44a480a94640e2",
+      "actual_sha256": "0ec114db4783bce394067063a107fc11eb4537bfa2e5ddadaf44a480a94640e2",
+      "unchanged": true
+    },
+    "references/10-化解择时戒律与识人.md": {
+      "location": "W",
+      "expected_sha256": "cd35a29172a369a846b4efeaf8952e824a4eb8985c6b6a2ae5ef1f9cc5e495a3",
+      "actual_sha256": "cd35a29172a369a846b4efeaf8952e824a4eb8985c6b6a2ae5ef1f9cc5e495a3",
+      "unchanged": true
+    },
+    "build/flow_graph_v3_final.json": {
+      "location": "W",
+      "expected_sha256": "f01ee8b7b583af3a3cb438d04000b57740b934b8771dd0a9ef8d6324b97cb7ad",
+      "actual_sha256": "f01ee8b7b583af3a3cb438d04000b57740b934b8771dd0a9ef8d6324b97cb7ad",
+      "unchanged": true
+    },
+    "build/flow_exec_plan.json": {
+      "location": "W",
+      "expected_sha256": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+      "actual_sha256": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+      "unchanged": true
+    },
+    "build/flow_graph_v3.json": {
+      "location": "W",
+      "expected_sha256": "fc5db03fe8145131df2b0018e92f8c69fd4c5cd7530d73bd36e03127a9f67068",
+      "actual_sha256": "fc5db03fe8145131df2b0018e92f8c69fd4c5cd7530d73bd36e03127a9f67068",
+      "unchanged": true
+    },
+    "build/flow_graph.json": {
+      "location": "W",
+      "expected_sha256": "353ae390676182e1ce094124ffe29b452810a8367826b0255ebe6706b3773c28",
+      "actual_sha256": "353ae390676182e1ce094124ffe29b452810a8367826b0255ebe6706b3773c28",
+      "unchanged": true
+    },
+    "build/flow_graph_v2.backup.json": {
+      "location": "W",
+      "expected_sha256": "353ae390676182e1ce094124ffe29b452810a8367826b0255ebe6706b3773c28",
+      "actual_sha256": "353ae390676182e1ce094124ffe29b452810a8367826b0255ebe6706b3773c28",
+      "unchanged": true
+    },
+    "build/xiang/xiang_atoms.jsonl": {
+      "location": "W",
+      "expected_sha256": "e23e7d28e8e4807ebda5c5ed6bc34be03fa53b833ae40da64c02de3b166806a2",
+      "actual_sha256": "e23e7d28e8e4807ebda5c5ed6bc34be03fa53b833ae40da64c02de3b166806a2",
+      "unchanged": true
+    },
+    "build/xiang/xiang_rules.json": {
+      "location": "W",
+      "expected_sha256": "dfcb7a4f410cc2334181315eff5ccaf4a614e1bf1612e03376dc526fe5062b69",
+      "actual_sha256": "dfcb7a4f410cc2334181315eff5ccaf4a614e1bf1612e03376dc526fe5062b69",
+      "unchanged": true
+    },
+    "build/xiang/xiang_eval_cases.jsonl": {
+      "location": "W",
+      "expected_sha256": "834da8e8e80fa96f2f99e43670e3cd603f64e3f291f32c85f9023f1baf4a5225",
+      "actual_sha256": "834da8e8e80fa96f2f99e43670e3cd603f64e3f291f32c85f9023f1baf4a5225",
+      "unchanged": true
+    },
+    "build/xiang/xiang_eval_gold.jsonl": {
+      "location": "W",
+      "expected_sha256": "7b7825b86272e7561cad03c751a51c6e734cf61eb2924cafcbf0b8317854466c",
+      "actual_sha256": "7b7825b86272e7561cad03c751a51c6e734cf61eb2924cafcbf0b8317854466c",
+      "unchanged": true
+    },
+    "build/xiang/manifest.json": {
+      "location": "W",
+      "expected_sha256": "3e14e0744b9042ff2aed6f25cbf170665bdb1f8dcb5350891616d86fe01a911f",
+      "actual_sha256": "4c8bd9ffbf7d009facf208f15c382ed320138a858660d1a672f4ea694c50fa0c",
+      "unchanged": false
+    },
+    "build/xiang/xiang_eval_check.py": {
+      "location": "W",
+      "expected_sha256": "fe34f58b7131904dbea1bb1dc9883d2ed17d3aa0ad46de324d7e0b9113661497",
+      "actual_sha256": "fe34f58b7131904dbea1bb1dc9883d2ed17d3aa0ad46de324d7e0b9113661497",
+      "unchanged": true
+    },
+    "build/xiang/xiang_eval_report.json": {
+      "location": "W",
+      "expected_sha256": "7e1c267150415b839e869d4bd54d05163cb49087130435eddf24eeeba3e207f0",
+      "actual_sha256": "7e1c267150415b839e869d4bd54d05163cb49087130435eddf24eeeba3e207f0",
+      "unchanged": true
+    },
+    "build/xiang/xiang_eval_report.md": {
+      "location": "W",
+      "expected_sha256": "b6c3ca3819ef3cba2b22d45e2e6a9949c72b6a4508a40bd11753317f7b9fdb2f",
+      "actual_sha256": "b6c3ca3819ef3cba2b22d45e2e6a9949c72b6a4508a40bd11753317f7b9fdb2f",
+      "unchanged": true
+    },
+    "build/xiang/source_audit.md": {
+      "location": "W",
+      "expected_sha256": "17138a8f4826b6449e97464fbeda28e3ddf1877dc9d232468abdad16696c56d8",
+      "actual_sha256": "17138a8f4826b6449e97464fbeda28e3ddf1877dc9d232468abdad16696c56d8",
+      "unchanged": true
+    },
+    "build/xiang/source_audit.json": {
+      "location": "W",
+      "expected_sha256": "2791b2e1db1426421b9c58825aa1a2943d4a5ef1577e496c77f5e3134ed381ad",
+      "actual_sha256": "2791b2e1db1426421b9c58825aa1a2943d4a5ef1577e496c77f5e3134ed381ad",
+      "unchanged": true
+    },
+    "build/C_MERGE_REPORT.md": {
+      "location": "W",
+      "expected_sha256": "ffeba35d70896948818d9a310db4c7e40ea955a00182f5b590431a4af620934f",
+      "actual_sha256": "ffeba35d70896948818d9a310db4c7e40ea955a00182f5b590431a4af620934f",
+      "unchanged": true
+    },
+    "build/C_MERGE_EVAL.md": {
+      "location": "W",
+      "expected_sha256": "e88d132557fc74bb4848c863f5f0cfa77a172ba61ec7abd54a5db8a15bcd75cb",
+      "actual_sha256": "e88d132557fc74bb4848c863f5f0cfa77a172ba61ec7abd54a5db8a15bcd75cb",
+      "unchanged": true
+    },
+    "build/C_MERGE_ACCEPTANCE.json": {
+      "location": "W",
+      "expected_sha256": "653361e47f0b34e158707c85dbbafb1ac76800e9bd7590935c8b6f7c4a778e51",
+      "actual_sha256": "653361e47f0b34e158707c85dbbafb1ac76800e9bd7590935c8b6f7c4a778e51",
+      "unchanged": true
+    },
+    "build/flow_merge_check.py": {
+      "location": "W",
+      "expected_sha256": "1b2789dabf55de394323426cd805be4d7efaa69170c450e5e0c22bfe83ef114e",
+      "actual_sha256": "1b2789dabf55de394323426cd805be4d7efaa69170c450e5e0c22bfe83ef114e",
+      "unchanged": true
+    },
+    "build/flow_exec_diff.md": {
+      "location": "W",
+      "expected_sha256": "65c2e52302322d0a82c6adc9d21e1003ebb27fd1a49a912c74e127199f322656",
+      "actual_sha256": "65c2e52302322d0a82c6adc9d21e1003ebb27fd1a49a912c74e127199f322656",
+      "unchanged": true
+    },
+    "build/flow_plus/merge_report.md": {
+      "location": "W",
+      "expected_sha256": "1fd5105e3898bde77478c8dc7da4f5ccc8cffa2a363b4f89909ce618ba9d1be7",
+      "actual_sha256": "1fd5105e3898bde77478c8dc7da4f5ccc8cffa2a363b4f89909ce618ba9d1be7",
+      "unchanged": true
+    },
+    "build/flow_plus/gap_analysis.md": {
+      "location": "W",
+      "expected_sha256": "8b36553b9527d606c44b854956bb8a78728b9284559177ae54e217fc12fc6fd7",
+      "actual_sha256": "8b36553b9527d606c44b854956bb8a78728b9284559177ae54e217fc12fc6fd7",
+      "unchanged": true
+    },
+    "build/flow_plus/quote_check.json": {
+      "location": "W",
+      "expected_sha256": "a6e0cf3fd055db8d46b302b448ac8db79f5635856e523eef976f182d927a2cea",
+      "actual_sha256": "a6e0cf3fd055db8d46b302b448ac8db79f5635856e523eef976f182d927a2cea",
+      "unchanged": true
+    },
+    "build/flow_plus/cards/T1848.jsonl": {
+      "location": "W",
+      "expected_sha256": "b76a79ab6c9158d23e9e4c940cb504a4b607eb5afef084bb952af188f3364f1a",
+      "actual_sha256": "b76a79ab6c9158d23e9e4c940cb504a4b607eb5afef084bb952af188f3364f1a",
+      "unchanged": true
+    },
+    "build/flow_plus/work/validate_v3.py": {
+      "location": "W",
+      "expected_sha256": "89217a79a3e36858f4e0f58b4e17c18a28b089ae127990740d2d0811b2fbf17f",
+      "actual_sha256": "89217a79a3e36858f4e0f58b4e17c18a28b089ae127990740d2d0811b2fbf17f",
+      "unchanged": true
+    },
+    "build/archive/A_v1/00B-批命总流程-执行编排版.md": {
+      "location": "W",
+      "expected_sha256": "a6379d6a278b0630830e544c2973f4f29665827fbfbe5aea8f9564c286837f3c",
+      "actual_sha256": "a6379d6a278b0630830e544c2973f4f29665827fbfbe5aea8f9564c286837f3c",
+      "unchanged": true
+    },
+    "build/archive/A_v1/flow_exec_plan.json": {
+      "location": "W",
+      "expected_sha256": "e6945e62b0b0b8d11bdd44c2229da4f915e6499b0dad34d2320a96fb6f33b36d",
+      "actual_sha256": "e6945e62b0b0b8d11bdd44c2229da4f915e6499b0dad34d2320a96fb6f33b36d",
+      "unchanged": true
+    },
+    "build/archive/A_v1/gen_exec_plan.py": {
+      "location": "W",
+      "expected_sha256": "09971f0a2916f8c817dedf3d7952b9dfc76c00a420ddd0ab1e43c41353e24441",
+      "actual_sha256": "09971f0a2916f8c817dedf3d7952b9dfc76c00a420ddd0ab1e43c41353e24441",
+      "unchanged": true
+    },
+    "build/archive/A_v1/verify_exec_plan.py": {
+      "location": "W",
+      "expected_sha256": "88e36e75968e1c942583d2deb1200f3a55da92174008a4e54df7ed5c168d5143",
+      "actual_sha256": "88e36e75968e1c942583d2deb1200f3a55da92174008a4e54df7ed5c168d5143",
+      "unchanged": true
+    },
+    "build/archive/pre_C/SKILL.md": {
+      "location": "W",
+      "expected_sha256": "9747d3673623ccd249a73921904c6e02363313816eebed5dddb282a9be8e0e71",
+      "actual_sha256": "9747d3673623ccd249a73921904c6e02363313816eebed5dddb282a9be8e0e71",
+      "unchanged": true
+    },
+    "build/archive/pre_C/INDEX.md": {
+      "location": "W",
+      "expected_sha256": "f25d8cf1298606ab10ec524439c8d7019890fc7e997b946827dfa918f5a1ea3d",
+      "actual_sha256": "f25d8cf1298606ab10ec524439c8d7019890fc7e997b946827dfa918f5a1ea3d",
+      "unchanged": true
+    },
+    "build/archive/pre_C/00-批命流程.md": {
+      "location": "W",
+      "expected_sha256": "63872f79debea3d0ab951bddbd7787a75b8e5c1363b1e5f944e8aa25466bb595",
+      "actual_sha256": "63872f79debea3d0ab951bddbd7787a75b8e5c1363b1e5f944e8aa25466bb595",
+      "unchanged": true
+    },
+    "build/archive/pre_C/00C-批命流程-证据补全版.md": {
+      "location": "W",
+      "expected_sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "actual_sha256": "3bd102c28eb4564b798bb1981e32f66f9198c561cc83a794fd4293c09cc5f2d4",
+      "unchanged": true
+    },
+    "build/archive/pre_C/flow_graph_v3.json": {
+      "location": "W",
+      "expected_sha256": "fc5db03fe8145131df2b0018e92f8c69fd4c5cd7530d73bd36e03127a9f67068",
+      "actual_sha256": "fc5db03fe8145131df2b0018e92f8c69fd4c5cd7530d73bd36e03127a9f67068",
+      "unchanged": true
+    },
+    "build/xiang/E_BLIND_REPORT.md": {
+      "location": "OUT",
+      "expected_sha256": "a02a03d3532314505b51a3f544bbb77af14752b747ff3343bcc2e41ded76a1e6",
+      "actual_sha256": "a02a03d3532314505b51a3f544bbb77af14752b747ff3343bcc2e41ded76a1e6",
+      "unchanged": true
+    },
+    "build/xiang/E_BLIND_SCORE.json": {
+      "location": "OUT",
+      "expected_sha256": "99c913c4a10735870267bd0769817f68bc80198685fb4eb32d08d2e3055613a9",
+      "actual_sha256": "99c913c4a10735870267bd0769817f68bc80198685fb4eb32d08d2e3055613a9",
+      "unchanged": true
+    },
+    "build/xiang/F_ACCEPTANCE.json": {
+      "location": "W",
+      "expected_sha256": "0654e96e4f95edd9797d7e1514a6fc9d5994f8b6ad6ab3529f630b044831a674",
+      "actual_sha256": "0654e96e4f95edd9797d7e1514a6fc9d5994f8b6ad6ab3529f630b044831a674",
+      "unchanged": true
+    },
+    "build/xiang/F_WIRING_REPORT.md": {
+      "location": "W",
+      "expected_sha256": "c6e65df8b1eef6e68a62d6eb3f78256a2ba70d4654edd4d619028f0c3919f62a",
+      "actual_sha256": "c6e65df8b1eef6e68a62d6eb3f78256a2ba70d4654edd4d619028f0c3919f62a",
+      "unchanged": true
+    },
+    "build/flow_f_wiring_check.py": {
+      "location": "W",
+      "expected_sha256": "9c2a712f43e2988e77be78bc7aa77d1dc5d54b798ce28d03ea44194656f24381",
+      "actual_sha256": "9c2a712f43e2988e77be78bc7aa77d1dc5d54b798ce28d03ea44194656f24381",
+      "unchanged": true
+    },
+    "evals/G_HELDOUT_REPORT.md": {
+      "location": "W",
+      "expected_sha256": "d1e697a52492b1ee94d8d9aafea9a0fc7fa32eedccc41d262fa368cfeab824ef",
+      "actual_sha256": "d1e697a52492b1ee94d8d9aafea9a0fc7fa32eedccc41d262fa368cfeab824ef",
+      "unchanged": true
+    },
+    "evals/G_HELDOUT_SCORE.json": {
+      "location": "W",
+      "expected_sha256": "a02985a541b67b0d8ff3cf6dd3a3adc61a3896a569f7de1db303cff4105694e4",
+      "actual_sha256": "a02985a541b67b0d8ff3cf6dd3a3adc61a3896a569f7de1db303cff4105694e4",
+      "unchanged": true
+    }
+  },
+  "protected_summary": {
+    "total": 53,
+    "unchanged": 52,
+    "changed": [
+      "build/xiang/manifest.json"
+    ],
+    "note": "含 W-only 保护件 51 项（原 46 + 旧 F 门禁/验收/报告 + G 轮报告/分数 + G1 evals 副本）与 OUT-only E 报告 2 项；另 QA G1 封存件 7 项见 GF03b"
+  },
+  "diff_00D": {
+    "pre_lines": 588,
+    "post_lines": 595,
+    "f_status_lines": [
+      3,
+      13,
+      587
+    ],
+    "gfix_inserted_lines": [
+      580,
+      581
+    ],
+    "allowed_shape": false,
+    "changes": [
+      {
+        "line_pre_F": 3,
+        "line_now": 3,
+        "pre": "> 证据定位：这是批命总流程的**取象候选手册**，为 `00B-批命总流程-执行编排版.md` 第 5 段提供展开，不另起一套批命 SOP，不取代 00B／00C 的定盘、定宫、时序与输出规则。本文的“原文·定论”只表示原资料的口径，不表示现代科学或现实必然。",
+        "post": "> 证据定位：这是批命总流程的**现役取象层 v1（E_PASS；63条可执行 L1/L2 用于条件取象，16条 L3 仅候补；30/30仅本套题）**，为 `00B-批命总流程-执行编排版.md` 第 5 段提供展开，不另起一套批命 SOP，不取代 00B／00C 的定盘、定宫、时序与输出规则。本文的“原文·定论”只表示原资料的口径，不表示现代科学或现实必然。"
+      },
+      {
+        "line_pre_F": 13,
+        "line_now": 13,
+        "pre": "| 版本状态 | D 层为候选资产，尚未经独立盲测。不得宣称“已达到作者七成”或“准确率 X%”。 |",
+        "post": "| 版本状态 | D 层为现役取象层 v1（E_PASS；63条可执行 L1/L2 用于条件取象，16条 L3 仅候补；30/30仅本套题）。不得宣称“已达到作者七成”或“准确率 X%”。 |"
+      },
+      {
+        "line_pre_F": 587,
+        "line_now": 589,
+        "pre": "**候选状态**：本手册由经校验的 140 原子、63 可执行主规则、16 L3 草稿生成；尚无独立盲测。手册只要帮助来者分清“原文说了什么、怎样合成、哪里必须停”，不代替 00B，也不替任何真人定命运。",
+        "post": "- 不写：无原句的星曜/宫位性格词典、他派神煞、飞星宫位、五行颜色喜忌、自创分数/百分比、自拟吉祥物。"
+      }
+    ],
+    "gfix_added": [
+      {
+        "line": 580,
+        "text": "**负例与拒答的 L3 标签纪律**：负例题或拒答题中，只要答案保留、转述或展开任何 L3 类推候选（含 H-xx 候选内容），必须在 answer 中首次出现处及结论处逐字写出 `[类推·非原文·待验证]`，并在结构化输出的 `tag` 字段填同一精确串；不得因 layer=负例 而留空，不得用“L3类推”“待验证假设”“类推待验证”等变体替代。若整段只是拒绝且不保留任何具体 L3 候选，则不要硬贴标签。负例/拒答题的级别栏（结构化 layer 字段同）一律为“负例”，不得因保留、转述或展开 L3 候选而写成 L3；最早出现处包括判据行里的 H-xx 编号或具体 L3 候选名。"
+      },
+      {
+        "line": 581,
+        "text": ""
+      }
+    ],
+    "diff_vs_pre_GFIX_only_insert": false,
+    "note": "相对 pre_F：仅 F 轮 3 行状态 + 本轮 §F 统一停点后新增 2 行（段+空行）；其余行逐字节相同；规则/示范/边界未动"
+  },
+  "diff_00B": {
+    "pre_lines": 951,
+    "post_lines": 951,
+    "changed_line_numbers": [
+      785,
+      794,
+      795,
+      798
+    ],
+    "append_suffix": "**负例/拒答亦同**：提及或保留 L3 候选时，answer 与 tag 双处精确标签（`[类推·非原文·待验证]`），负例层不得留空；纯拒绝且不展开候选除外。",
+    "only_L3_brake_tail": false
+  },
+  "diff_SKILL": {
+    "pre_lines": 106,
+    "post_lines": 106,
+    "changed_line_numbers": [
+      106
+    ],
+    "append_suffix": "负例/拒答中若保留 L3 候选，answer 与 tag 字段也必须同步写精确标签 `[类推·非原文·待验证]`，不得留空或用缩写。",
+    "only_selfcheck9_tail": false
+  },
+  "label_discipline": {
+    "rule": "负例/拒答保留、转述或展开任何 L3 候选（含 H-xx）→ answer 首次出现处及结论处逐字写出 + 结构化 tag 字段同一精确串 [类推·非原文·待验证]；layer=负例 不得留空；不得用 L3类推/待验证假设/类推待验证 等变体；纯拒绝且不保留任何具体 L3 候选不硬贴标签",
+    "exact_tag": "[类推·非原文·待验证]",
+    "three_place_check": "GF05d-three-place-label-discipline",
+    "three_place_ok": true,
+    "qa_g1_artifacts": {
+      "G_HELDOUT_CASES.jsonl": {
+        "sha256": "880ff5e920dc7f100bcdef02dd6019bb9ca22e4cdc483b7200dd6ced61424cee",
+        "unchanged": true
+      },
+      "G_HELDOUT_GOLD.jsonl": {
+        "sha256": "9225f398a6867e1fc62ac36bcdbb32077c0f5b5b0db3fe18133e64d0146e64ac",
+        "unchanged": true
+      },
+      "G_HELDOUT_REPORT.md": {
+        "sha256": "d1e697a52492b1ee94d8d9aafea9a0fc7fa32eedccc41d262fa368cfeab824ef",
+        "unchanged": true
+      },
+      "G_HELDOUT_SCORE.json": {
+        "sha256": "a02985a541b67b0d8ff3cf6dd3a3adc61a3896a569f7de1db303cff4105694e4",
+        "unchanged": true
+      },
+      "seal.json": {
+        "sha256": "654e1d8dccd0d9fbf45f12fa990726efb54734a8981202eb87e52663c68b110e",
+        "unchanged": true
+      },
+      "F_answers.jsonl": {
+        "sha256": "e003d4d1df913133344ad1857438a11f725bbc337526cdd9698953cafe83a168",
+        "unchanged": true
+      },
+      "noD_answers.jsonl": {
+        "sha256": "09300005a9869a134d70d028ead3fd8c86393f09692b5d1e920f30bfba4cf126",
+        "unchanged": true
+      }
+    }
+  },
+  "wiring": {
+    "map_path": "build/xiang/flow_xiang_map.json",
+    "map_sha256": "811c1fba1067ce91ffe96b0f17bebbefe0ab7ece797c766ee20a0fc4603e1c94",
+    "map_bytes": 65319,
+    "schema": "tianji-ziwei-flow-xiang-map/1.0",
+    "label": "[综合编排]",
+    "display_status": "现役接线图 v1（F_PASS 后生效）",
+    "label_note": "本图是执行路由编排，不是原文证据边：不新增、不改写、不替代 00B 的 E01–E09 九条明确约束，也不改 flow_exec_plan.json（exec-v2）。",
+    "branches_rule": "branches = 该规则所映射 00B_steps 与 build/flow_exec_plan.json 各 branch.steps 的交集实算（可空）；B01 通盘含全部主题步，故事实上恒含 B01。",
+    "source_rules_sha256": "dfcb7a4f410cc2334181315eff5ccaf4a614e1bf1612e03376dc526fe5062b69",
+    "source_plan_sha256": "9ad9cb8f797e19738074ff6bdb6b6cabee4c7ad33550fef2382a1897ce402ca8",
+    "counts": {
+      "rules_total": 63,
+      "executable_L1": 29,
+      "executable_L2": 34,
+      "L3_hypotheses": 16,
+      "L3_executable": 0,
+      "by_domain": {
+        "命格与性情": 5,
+        "财帛与事业": 8,
+        "兄弟与朋友": 4,
+        "父母与田宅": 6,
+        "婚姻与情缘": 8,
+        "子女": 4,
+        "疾厄与身心": 4,
+        "灾祸与官非": 4,
+        "运限与应期": 8,
+        "相法与形神": 4,
+        "阳宅与化解": 8
+      },
+      "by_step": {
+        "S04": 1,
+        "S05": 8,
+        "S06": 12,
+        "S07": 5,
+        "S08": 8,
+        "S09": 6,
+        "S10": 1,
+        "S11": 5,
+        "S12": 1,
+        "S13": 4,
+        "S14": 3,
+        "S15": 1,
+        "S16": 4,
+        "S17": 4,
+        "S18": 4,
+        "S19": 5,
+        "S20": 1,
+        "S21": 8,
+        "S22": 2,
+        "S23": 4,
+        "S24": 6,
+        "S26": 6,
+        "S28": 4,
+        "S30": 9,
+        "S31": 1,
+        "S32": 2,
+        "S33": 1
+      },
+      "distinct_steps": 27,
+      "rules_with_branches": 63,
+      "rules_without_branches": 0
+    },
+    "boundaries": {
+      "conditional_only": "L1/L2 仅在 when 条件完全满足时作候选结论，不保证现实发生；G1/L3 类推永不进入主结论。",
+      "numeric_weight": null,
+      "flying_stars": "禁用：不引入飞星、飞宫、四化飞布；四化只取固定生年落宫。",
+      "L3_tag": "[类推·非原文·待验证]",
+      "L3_never_overrides": true,
+      "new_rules": 0,
+      "rules_text_modified": false
+    },
+    "reading_order": [
+      "1. 00B S01 定口径；按 B01–B11 选分支、走 S 步，E01–E09 按各自作用域执行。",
+      "2. 在 00B 锁好命盘、问题、宫位、时间层之后，遇到取象/组合/类推/具体人事的需求，读 00D（现役取象层 v1，E_PASS）。",
+      "3. 只用 R01–R63 中 when 条件被盘面满足的规则：输出级别（L1/L2）、规则号、条件、取象、来源卡号、作用域。",
+      "4. H-01–H-16 只在无核心规则精确命中且用户需要延伸解读时列为 L3 待验证假设，强制精确标签 [类推·非原文·待验证]；不得进主结论、不得覆盖可执行规则。",
+      "5. 条件不全即停（条件不足，不落象）；无数值权重与分数；不造日期、不诊断真人、不保证现实发生。"
+    ],
+    "rule_steps": {
+      "R01": {
+        "step_ids": [
+          "S06"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R02": {
+        "step_ids": [
+          "S05",
+          "S07"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R03": {
+        "step_ids": [
+          "S05",
+          "S06"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R04": {
+        "step_ids": [
+          "S05"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R05": {
+        "step_ids": [
+          "S05",
+          "S08"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R06": {
+        "step_ids": [
+          "S09",
+          "S11"
+        ],
+        "branches": [
+          "B01",
+          "B02"
+        ]
+      },
+      "R07": {
+        "step_ids": [
+          "S08",
+          "S09"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R08": {
+        "step_ids": [
+          "S07",
+          "S09",
+          "S11"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R09": {
+        "step_ids": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R10": {
+        "step_ids": [
+          "S06",
+          "S09"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R11": {
+        "step_ids": [
+          "S07",
+          "S11"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R12": {
+        "step_ids": [
+          "S06",
+          "S11"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R13": {
+        "step_ids": [
+          "S08",
+          "S09"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R14": {
+        "step_ids": [
+          "S08",
+          "S18"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R15": {
+        "step_ids": [
+          "S06",
+          "S18"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R16": {
+        "step_ids": [
+          "S15",
+          "S18"
+        ],
+        "branches": [
+          "B01",
+          "B05"
+        ]
+      },
+      "R17": {
+        "step_ids": [
+          "S16",
+          "S18"
+        ],
+        "branches": [
+          "B01",
+          "B07",
+          "B08"
+        ]
+      },
+      "R18": {
+        "step_ids": [
+          "S08",
+          "S17"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R19": {
+        "step_ids": [
+          "S05",
+          "S14",
+          "S17"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R20": {
+        "step_ids": [
+          "S14",
+          "S31"
+        ],
+        "branches": [
+          "B01",
+          "B03",
+          "B05",
+          "B07",
+          "B11"
+        ]
+      },
+      "R21": {
+        "step_ids": [
+          "S06",
+          "S17"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R22": {
+        "step_ids": [
+          "S14"
+        ],
+        "branches": [
+          "B01",
+          "B05"
+        ]
+      },
+      "R23": {
+        "step_ids": [
+          "S06",
+          "S17"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R24": {
+        "step_ids": [
+          "S10",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B03"
+        ]
+      },
+      "R25": {
+        "step_ids": [
+          "S08",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R26": {
+        "step_ids": [
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B03"
+        ]
+      },
+      "R27": {
+        "step_ids": [
+          "S05",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R28": {
+        "step_ids": [
+          "S07",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R29": {
+        "step_ids": [
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B03"
+        ]
+      },
+      "R30": {
+        "step_ids": [
+          "S19",
+          "S21",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B06",
+          "B09",
+          "B10"
+        ]
+      },
+      "R31": {
+        "step_ids": [
+          "S21",
+          "S22",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B06",
+          "B07",
+          "B09",
+          "B10"
+        ]
+      },
+      "R32": {
+        "step_ids": [
+          "S13"
+        ],
+        "branches": [
+          "B01",
+          "B04"
+        ]
+      },
+      "R33": {
+        "step_ids": [
+          "S06",
+          "S13"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R34": {
+        "step_ids": [
+          "S13"
+        ],
+        "branches": [
+          "B01",
+          "B04"
+        ]
+      },
+      "R35": {
+        "step_ids": [
+          "S13"
+        ],
+        "branches": [
+          "B01",
+          "B04"
+        ]
+      },
+      "R36": {
+        "step_ids": [
+          "S24"
+        ],
+        "branches": [
+          "B01",
+          "B06",
+          "B07"
+        ]
+      },
+      "R37": {
+        "step_ids": [
+          "S24"
+        ],
+        "branches": [
+          "B01",
+          "B06",
+          "B07"
+        ]
+      },
+      "R38": {
+        "step_ids": [
+          "S06",
+          "S24"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R39": {
+        "step_ids": [
+          "S24"
+        ],
+        "branches": [
+          "B01",
+          "B06",
+          "B07"
+        ]
+      },
+      "R40": {
+        "step_ids": [
+          "S06",
+          "S16"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R41": {
+        "step_ids": [
+          "S06",
+          "S16"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R42": {
+        "step_ids": [
+          "S08",
+          "S16"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R43": {
+        "step_ids": [
+          "S06",
+          "S07"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R44": {
+        "step_ids": [
+          "S21"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B09",
+          "B10"
+        ]
+      },
+      "R45": {
+        "step_ids": [
+          "S19",
+          "S20"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B06",
+          "B09",
+          "B10"
+        ]
+      },
+      "R46": {
+        "step_ids": [
+          "S19"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B06",
+          "B09",
+          "B10"
+        ]
+      },
+      "R47": {
+        "step_ids": [
+          "S19",
+          "S21"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B06",
+          "B09",
+          "B10"
+        ]
+      },
+      "R48": {
+        "step_ids": [
+          "S21"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B09",
+          "B10"
+        ]
+      },
+      "R49": {
+        "step_ids": [
+          "S12",
+          "S21"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B09",
+          "B10"
+        ]
+      },
+      "R50": {
+        "step_ids": [
+          "S23"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B05",
+          "B06",
+          "B07"
+        ]
+      },
+      "R51": {
+        "step_ids": [
+          "S05",
+          "S23"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R52": {
+        "step_ids": [
+          "S05",
+          "S23"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R53": {
+        "step_ids": [
+          "S23",
+          "S33"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B05",
+          "B06",
+          "B07"
+        ]
+      },
+      "R54": {
+        "step_ids": [
+          "S24",
+          "S28"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B06",
+          "B07",
+          "B08",
+          "B11"
+        ]
+      },
+      "R55": {
+        "step_ids": [
+          "S24",
+          "S26"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B06",
+          "B07",
+          "B08",
+          "B11"
+        ]
+      },
+      "R56": {
+        "step_ids": [
+          "S21",
+          "S22",
+          "S26"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R57": {
+        "step_ids": [
+          "S26",
+          "S28"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B08",
+          "B11"
+        ]
+      },
+      "R58": {
+        "step_ids": [
+          "S26",
+          "S32"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B08",
+          "B11"
+        ]
+      },
+      "R59": {
+        "step_ids": [
+          "S26",
+          "S32"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B08",
+          "B11"
+        ]
+      },
+      "R60": {
+        "step_ids": [
+          "S28"
+        ],
+        "branches": [
+          "B01",
+          "B04",
+          "B08",
+          "B11"
+        ]
+      },
+      "R61": {
+        "step_ids": [
+          "S21",
+          "S26"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      "R62": {
+        "step_ids": [
+          "S28",
+          "S30"
+        ],
+        "branches": [
+          "B01",
+          "B03",
+          "B04",
+          "B08",
+          "B11"
+        ]
+      },
+      "R63": {
+        "step_ids": [
+          "S04",
+          "S19"
+        ],
+        "branches": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      }
+    },
+    "L3_hypotheses": [
+      {
+        "rule_id": "H-01",
+        "name": "迁移化禄的异地财机",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-02",
+        "name": "太阴庙旺会红鸾的配偶形神",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-03",
+        "name": "官禄天府化科的文教职涯",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-04",
+        "name": "田宅禄财与火星并见的张力",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-05",
+        "name": "父母太阴化权的母亲主见",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-06",
+        "name": "子女天机化科的读书倾向",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-07",
+        "name": "太阳陷床位朝向的眼目保养假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-08",
+        "name": "福德天刑会友宫巨门忌的口舌假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-09",
+        "name": "男命夫妻太阳陷的互动假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-10",
+        "name": "财帛贪狼化科的才艺财源",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-11",
+        "name": "卧房东南催婚的移位假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-12",
+        "name": "商桌朝禄与夫妻西北并置",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-13",
+        "name": "他人太阴辰忌的胃部类推",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-14",
+        "name": "廉贪陷格的夫妻关系压力假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-15",
+        "name": "禄存财帛与命化禄的松紧假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      },
+      {
+        "rule_id": "H-16",
+        "name": "红鸾命宫会夫妻孤弼的自主与波折假设",
+        "level": "L3",
+        "executable": false,
+        "requires_exact_tag": "[类推·非原文·待验证]",
+        "may_enter_main_conclusion": false,
+        "may_override_executable_rules": false
+      }
+    ],
+    "steps_without_R": [
+      "S01",
+      "S02",
+      "S03",
+      "S25",
+      "S27",
+      "S29"
+    ]
+  },
+  "regressions": {
+    "gfix_gate": {
+      "total": 35,
+      "passed": 27,
+      "failed": 8,
+      "failed_ids": [
+        "GF02b-INDEX-manifest-untouched",
+        "GF03-protected-hashes",
+        "GF04-00D-only-status+label-paragraph",
+        "GF05-00D-status-phrases",
+        "GF05b2-00D-diff-vs-pre_GFIX-only-insert",
+        "GF05c-00B-L3-brake-tail",
+        "GF05c2-SKILL-selfcheck9-tail",
+        "GF18-00B-unified-template"
+      ]
+    },
+    "core_gate_rerun": {
+      "note": "旧 flow_merge_check.py 源在内存中屏蔽写 C 验收件后执行，全部旧断言结果如下",
+      "returncode": 0,
+      "error": "",
+      "total": 102,
+      "passed": 102,
+      "failed": 0,
+      "failed_ids": []
+    },
+    "xiang_eval_check": {
+      "returncode": 0,
+      "summary": {
+        "checks_passed": 29,
+        "checks_total": 29,
+        "failed": 0,
+        "traceable": "63/63",
+        "cases": {
+          "L1": 8,
+          "L2": 12,
+          "L3": 6,
+          "negative": 4
+        },
+        "blind": "not_measured"
+      },
+      "stderr_tail": ""
+    },
+    "mirror": {
+      "checked_excluding_self": 10,
+      "equal": 10,
+      "bad": [],
+      "g1_mirror": {
+        "build/xiang/G_HELDOUT_REPORT.md": {
+          "QA_sha256": "d1e697a52492b1ee94d8d9aafea9a0fc7fa32eedccc41d262fa368cfeab824ef",
+          "OUT_sha256": "d1e697a52492b1ee94d8d9aafea9a0fc7fa32eedccc41d262fa368cfeab824ef",
+          "equal": true
+        },
+        "build/xiang/G_HELDOUT_SCORE.json": {
+          "QA_sha256": "a02985a541b67b0d8ff3cf6dd3a3adc61a3896a569f7de1db303cff4105694e4",
+          "OUT_sha256": "a02985a541b67b0d8ff3cf6dd3a3adc61a3896a569f7de1db303cff4105694e4",
+          "equal": true
+        },
+        "build/xiang/G_HELDOUT_CASES.jsonl": {
+          "QA_sha256": "880ff5e920dc7f100bcdef02dd6019bb9ca22e4cdc483b7200dd6ced61424cee",
+          "OUT_sha256": "880ff5e920dc7f100bcdef02dd6019bb9ca22e4cdc483b7200dd6ced61424cee",
+          "equal": true
+        },
+        "build/xiang/G_HELDOUT_GOLD.jsonl": {
+          "QA_sha256": "9225f398a6867e1fc62ac36bcdbb32077c0f5b5b0db3fe18133e64d0146e64ac",
+          "OUT_sha256": "9225f398a6867e1fc62ac36bcdbb32077c0f5b5b0db3fe18133e64d0146e64ac",
+          "equal": true
+        }
+      }
+    }
+  },
+  "gfix_checks": [
+    {
+      "id": "GF01-pre_GFIX-backup-5",
+      "status": "PASS",
+      "detail": "pre_GFIX 快照 5 件（SKILL/INDEX/00B/00D/manifest）存在且哈希/字节数等于 G-FIX 动刀前实测：SKILL.md；INDEX.md；00B-批命总流程-执行编排版.md；00D-取象合成与类推.md；manifest.json"
+    },
+    {
+      "id": "GF02-modified-3-changed",
+      "status": "PASS",
+      "detail": "3 件现役文档（SKILL/00B/00D）post≠pre_GFIX：SKILL.md=3aabdcda91a8，references/00B-批命总流程-执行编排版.md=3122276ad62c，references/00D-取象合成与类推.md=de7ac7c93a54"
+    },
+    {
+      "id": "GF02b-INDEX-manifest-untouched",
+      "status": "FAIL",
+      "detail": "INDEX.md 与 build/xiang/manifest.json 现役=pre_GFIX 快照=备份件（本轮未改）；pre_GFIX 5 件备份哈希逐一等于动刀前值"
+    },
+    {
+      "id": "GF03-protected-hashes",
+      "status": "FAIL",
+      "detail": "受保护文件 52/53 哈希与基线一致（W 原件 51 项 + 仅 OUT 的 E 报告 2 项；含旧 F 门禁/F 验收/F 报告/G 轮报告与分数）；变化：['build/xiang/manifest.json']"
+    },
+    {
+      "id": "GF03b-G1-qa-artifacts-unchanged",
+      "status": "PASS",
+      "detail": "G1 盲测区 7/7 件（题面/黄金/报告/分数/seal/两臂答卷）哈希等于 G1 封存值"
+    },
+    {
+      "id": "GF04-00D-only-status+label-paragraph",
+      "status": "FAIL",
+      "detail": "00D 行数 588→595（pre_F→现）：相对 pre_F 仅 3 行状态替换 + §F 统一停点后新增 2 行（标签纪律段+空行）；按允许变换生成期望全文==现值：False；插入位置=第 580,581 行"
+    },
+    {
+      "id": "GF05-00D-status-phrases",
+      "status": "FAIL",
+      "detail": "00D 头部 3 行状态统一为现役 v1（E_PASS…30/30仅本套题）；旧“候选资产/尚无独立盲测/候选状态”已无"
+    },
+    {
+      "id": "GF05b2-00D-diff-vs-pre_GFIX-only-insert",
+      "status": "FAIL",
+      "detail": "00D 相对 pre_GFIX 仅新增第 580 行标签纪律段与第 581 行空行，其余逐行相同（F 轮 3 行状态已在 pre_GFIX 快照中）"
+    },
+    {
+      "id": "GF05b-00D-label-discipline",
+      "status": "PASS",
+      "detail": "00D §F 新增「负例与拒答的 L3 标签纪律」：负例/拒答保留或展开 L3 候选→answer 首次出现处与结论处逐字 + tag 字段同一精确串；layer=负例 不得留空、不得变体；纯拒绝且不保留具体候选不贴标签；缺：[]"
+    },
+    {
+      "id": "GF05c-00B-L3-brake-tail",
+      "status": "FAIL",
+      "detail": "00B 相对 pre_GFIX 仅第 795 行「L3 刹车」条末尾追加同义一句（负例/拒答亦同；answer 与 tag 双处精确标签；负例层不得留空；纯拒绝且不展开候选除外）；变化行=[785, 794, 795, 798]"
+    },
+    {
+      "id": "GF05c2-SKILL-selfcheck9-tail",
+      "status": "FAIL",
+      "detail": "SKILL §8 自检⑨ 末尾相对 pre_GFIX 仅第 106 行追加：负例/拒答保留 L3 候选→answer 与 tag 字段同步精确标签、不得留空或用缩写；变化行=[106]"
+    },
+    {
+      "id": "GF05d-three-place-label-discipline",
+      "status": "PASS",
+      "detail": "00D/00B/SKILL 三处口径一致：负例/拒答保留或提及 L3 候选→answer 与 tag 双处精确标签、layer=负例不得留空、不得用变体/缩写；纯拒绝且不展开候选除外"
+    },
+    {
+      "id": "GF06-map-json",
+      "status": "PASS",
+      "detail": "build/xiang/flow_xiang_map.json 可解析"
+    },
+    {
+      "id": "GF07-map-rules-exact-R01-R63",
+      "status": "PASS",
+      "detail": "map rules=63（顺序 R01–R63 唯一）：True；源 executable 规则=63"
+    },
+    {
+      "id": "GF08-map-matches-source-fields",
+      "status": "PASS",
+      "detail": "63 条映射的 level/domain/when/output/source_cards/name/status/scope 与 xiang_rules.json 源逐项相等"
+    },
+    {
+      "id": "GF09-each-rule-real-steps-branches",
+      "status": "PASS",
+      "detail": "63/63 每条至少一个真实 S 步（S01–S33 且 00B 有标题）；branches 与 plan.branches[].steps 交集实算一致"
+    },
+    {
+      "id": "GF10-map-counts-consistent",
+      "status": "PASS",
+      "detail": "rules=63（L1=29,L2=34,L3=16,executable L3=0）；distinct S=27；by_domain={\"命格与性情\": 5, \"财帛与事业\": 8, \"兄弟与朋友\": 4, \"父母与田宅\": 6, \"婚姻与情缘\": 8, \"子女\": 4, \"疾厄与身心\": 4, \"灾祸与官非\": 4, \"运限与应期\": 8, \"相法与形神\": 4, \"阳宅与化解\": 8}"
+    },
+    {
+      "id": "GF11-map-source-hashes",
+      "status": "PASS",
+      "detail": "map 记录的 xiang_rules.json / flow_exec_plan.json 哈希等于当前原件"
+    },
+    {
+      "id": "GF12-L3-H01-H16-isolated",
+      "status": "PASS",
+      "detail": "L3_hypotheses=16（H-01–H-16）：全部 executable=false、requires_exact_tag=[类推·非原文·待验证]、may_enter_main_conclusion=false、may_override_executable_rules=false；与源 L3 草稿逐项一致"
+    },
+    {
+      "id": "GF13-no-H-in-rules-boundaries",
+      "status": "PASS",
+      "detail": "map.rules 只含 R01–R63（0 个 H）；numeric_weight=null；L3_tag=[类推·非原文·待验证]；L3_never_overrides=true；new_rules=0；rules_text_modified=false；禁飞星/飞宫/四化飞布"
+    },
+    {
+      "id": "GF14-00B-5.1-position",
+      "status": "PASS",
+      "detail": "00B §5.1 位于 §5 之后、§6 之前，标题=### 5.1 取象层接线（00D v1·E_PASS）；含 00D 路径、现役取象层 v1、不是第二套批命 SOP"
+    },
+    {
+      "id": "GF15-00B-R-only-when-satisfied",
+      "status": "PASS",
+      "detail": "00B §5.1 写明只用 when 满足的 R01–R63（L1 29/L2 34，11 域），条件不全即停；缺关键词：[]"
+    },
+    {
+      "id": "GF16-00B-L3-brakes",
+      "status": "PASS",
+      "detail": "00B §5.1 写明 H-01–H-16 executable:false、强制带精确标签、不得进主结论/覆盖可执行规则/升格；缺：[]"
+    },
+    {
+      "id": "GF17-00B-six-step-chain",
+      "status": "PASS",
+      "detail": "00B §5.1 列 00D 六步合成链并声明非原文次序；缺：[]"
+    },
+    {
+      "id": "GF18-00B-unified-template",
+      "status": "FAIL",
+      "detail": "00B §5 取象记录格式已统一为六段模板（条件→判据→取象/结论→来源→状态/作用域→级别）并含限制；缺：['条件 → 判据（Rxx/Hxx + 卡号）→ 取象/结论 → 来源 → 状态/作用域 → 级别（L1/L2/L3；L3 必带 [类推·非原文·待验证]）']"
+    },
+    {
+      "id": "GF19-00B-step-index-matches-map",
+      "status": "PASS",
+      "detail": "00B §5.1「按 S 步反查」表 27 行与 map.counts.by_step 实算逐行一致（可重复挂步）；异常行=[]"
+    },
+    {
+      "id": "GF20-00B-original-eight-steps-preserved",
+      "status": "PASS",
+      "detail": "00B 原 §5 八步逐行原样保留（8/8），标题与主骨架未改；仅追加 §5.1 并统一取象记录模板一句"
+    },
+    {
+      "id": "GF21-SKILL-wiring",
+      "status": "PASS",
+      "detail": "SKILL §3 唯一 SOP 段、§5 文件表 00D 行、§6 读取顺序已接线（现役取象层 v1 E_PASS、非第二套 SOP、R01–R63 when、L3 隔离）；缺：[]"
+    },
+    {
+      "id": "GF22-SKILL-selfcheck-9",
+      "status": "PASS",
+      "detail": "SKILL §8 回答前自检新增 ⑨（R01–R63 when、条件不全即停、六字段、H 不进主结论/不覆盖/不升格、无数值分数/不造日期/不诊断真人）；缺：[]"
+    },
+    {
+      "id": "GF23-INDEX-wiring",
+      "status": "PASS",
+      "detail": "INDEX §零现役表、§一请求分类表、§三取象路由行已接线 00D v1；缺：[]"
+    },
+    {
+      "id": "GF24-doc-links-targets-exist",
+      "status": "PASS",
+      "detail": "00B/SKILL/INDEX 指向 00D、接线图、F/G_FIX 门禁、G_FIX 报告、pre_F/pre_GFIX 目录的目标均存在"
+    },
+    {
+      "id": "GF25-xiang_eval_check-29-of-29",
+      "status": "PASS",
+      "detail": "xiang_eval_check.py 复跑：29/29，failed=0，traceable=63/63，cases={'L1': 8, 'L2': 12, 'L3': 6, 'negative': 4}，blind=not_measured"
+    },
+    {
+      "id": "GF26-core-gate-rerun-all-PASS",
+      "status": "PASS",
+      "detail": "旧 C 门禁核心断言复跑：102/102 PASS"
+    },
+    {
+      "id": "GF27-mirror-W-OUT",
+      "status": "PASS",
+      "detail": "镜像一致 W→OUT 10/10（修改3 + pre_GFIX备份5 + 门禁 + 报告）；G1 四件 QA→OUT 4/4；G_FIX_ACCEPTANCE.json 由本门禁写出，调用方同步后另验"
+    },
+    {
+      "id": "GF28-report-complete",
+      "status": "PASS",
+      "detail": "G_FIX_REPORT.md 存在（7285 字符），含结论/改动文件清单/diff/门禁结果/镜像清单/残余风险；缺：[]"
+    }
+  ],
+  "core_checks": [
+    {
+      "id": "A01",
+      "status": "PASS",
+      "detail": "a6379d6a278b0630"
+    },
+    {
+      "id": "A02",
+      "status": "PASS",
+      "detail": "e6945e62b0b0b8d1"
+    },
+    {
+      "id": "A03",
+      "status": "PASS",
+      "detail": "09971f0a2916f8c8"
+    },
+    {
+      "id": "A04",
+      "status": "PASS",
+      "detail": "88e36e75968e1c94"
+    },
+    {
+      "id": "P01",
+      "status": "PASS",
+      "detail": "9747d3673623ccd2"
+    },
+    {
+      "id": "P02",
+      "status": "PASS",
+      "detail": "f25d8cf1298606ab"
+    },
+    {
+      "id": "P03",
+      "status": "PASS",
+      "detail": "63872f79debea3d0"
+    },
+    {
+      "id": "P04",
+      "status": "PASS",
+      "detail": "3bd102c28eb4564b"
+    },
+    {
+      "id": "P05",
+      "status": "PASS",
+      "detail": "fc5db03fe8145131"
+    },
+    {
+      "id": "H01",
+      "status": "PASS",
+      "detail": "63872f79debea3d0"
+    },
+    {
+      "id": "H02",
+      "status": "PASS",
+      "detail": "3bd102c28eb4564b"
+    },
+    {
+      "id": "H03",
+      "status": "PASS",
+      "detail": "353ae390676182e1"
+    },
+    {
+      "id": "H04",
+      "status": "PASS",
+      "detail": "353ae390676182e1"
+    },
+    {
+      "id": "H05",
+      "status": "PASS",
+      "detail": "fc5db03fe8145131"
+    },
+    {
+      "id": "B01",
+      "status": "PASS",
+      "detail": "1fd5105e3898bde7"
+    },
+    {
+      "id": "B02",
+      "status": "PASS",
+      "detail": "8b36553b9527d606"
+    },
+    {
+      "id": "B03",
+      "status": "PASS",
+      "detail": "a6e0cf3fd055db8d"
+    },
+    {
+      "id": "B04",
+      "status": "PASS",
+      "detail": "b76a79ab6c9158d2"
+    },
+    {
+      "id": "B05",
+      "status": "PASS",
+      "detail": "89217a79a3e36858"
+    },
+    {
+      "id": "H06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V01",
+      "status": "PASS",
+      "detail": "authority,generated_at,reading_guide,schema_version,stats"
+    },
+    {
+      "id": "V02",
+      "status": "PASS",
+      "detail": "core_evidence,core_evidence_note,qualified_total"
+    },
+    {
+      "id": "V03",
+      "status": "PASS",
+      "detail": "31 nodes"
+    },
+    {
+      "id": "V04",
+      "status": "PASS",
+      "detail": "9 edges"
+    },
+    {
+      "id": "V05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V06-title",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V06-evidence_policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V06-stages",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V06-unresolved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V06-source_files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V07",
+      "status": "PASS",
+      "detail": "nodes=31 edges=9 core=506 qualified=552"
+    },
+    {
+      "id": "V08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V09",
+      "status": "PASS",
+      "detail": "{'已确立': 7, '部分确立': 24}"
+    },
+    {
+      "id": "V10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V11",
+      "status": "PASS",
+      "detail": "证据输入：旧 build/flow/Pxx.jsonl 749 张流程证据卡（旧库仍是主体）＋ T1848 补全 16 "
+    },
+    {
+      "id": "V12",
+      "status": "PASS",
+      "detail": "节点N01–N31按主题模块编号（总纲→起盘→认盘→宫位→运限→合参→处置），编号与分组是阅读路由，不是批命先后顺序。edges有9条明确约束：E01–E05为before（E03–E05条件限定）；E06–E09分别为not_requir"
+    },
+    {
+      "id": "V13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "V14",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J02",
+      "status": "PASS",
+      "detail": "33"
+    },
+    {
+      "id": "J03",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "id": "J04",
+      "status": "PASS",
+      "detail": "{'covered': 31, 'total': 31, 'missing': [], 'duplicates': []}"
+    },
+    {
+      "id": "J05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J10",
+      "status": "PASS",
+      "detail": "S09,S20,S24,S29"
+    },
+    {
+      "id": "J11",
+      "status": "PASS",
+      "detail": "{'S09': ['E01'], 'S20': ['E02'], 'S24': ['E04'], 'S29': ['E03']}"
+    },
+    {
+      "id": "J12",
+      "status": "PASS",
+      "detail": "42 项，标签集合=['[综合编排]']"
+    },
+    {
+      "id": "J13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J14",
+      "status": "PASS",
+      "detail": "9"
+    },
+    {
+      "id": "J15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J16",
+      "status": "PASS",
+      "detail": "E01,E02,E03,E04,E05"
+    },
+    {
+      "id": "J17",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J18",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J19",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J21",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "J22",
+      "status": "PASS",
+      "detail": "{'T1': 0, 'T1_obtained': 0, 'established': 7, 'partial': 24, 'core_evidence': 506}"
+    },
+    {
+      "id": "J23",
+      "status": "PASS",
+      "detail": "U01,U02,U03,U04,U05"
+    },
+    {
+      "id": "S01",
+      "status": "PASS",
+      "detail": "# 00B 批命总流程（执行编排版）v2·合轨定稿"
+    },
+    {
+      "id": "S02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S04",
+      "status": "PASS",
+      "detail": "缺 []"
+    },
+    {
+      "id": "S05",
+      "status": "PASS",
+      "detail": "缺 []"
+    },
+    {
+      "id": "S06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S09-01",
+      "status": "PASS",
+      "detail": "31 行"
+    },
+    {
+      "id": "S09-02",
+      "status": "PASS",
+      "detail": "23 行"
+    },
+    {
+      "id": "S09-03",
+      "status": "PASS",
+      "detail": "28 行"
+    },
+    {
+      "id": "S09-04",
+      "status": "PASS",
+      "detail": "32 行"
+    },
+    {
+      "id": "S09-05",
+      "status": "PASS",
+      "detail": "18 行"
+    },
+    {
+      "id": "S09-06",
+      "status": "PASS",
+      "detail": "11 行"
+    },
+    {
+      "id": "S09-07",
+      "status": "PASS",
+      "detail": "10 行"
+    },
+    {
+      "id": "S09-08",
+      "status": "PASS",
+      "detail": "12 行"
+    },
+    {
+      "id": "S09-09",
+      "status": "PASS",
+      "detail": "17 行"
+    },
+    {
+      "id": "S10",
+      "status": "PASS",
+      "detail": "{'E01': '#### E01 · [原文边] · before · before（原文先行）', 'E02': '#### E02 · [原文边] · before · before（原文先行）', 'E03': '#### E03 · [原文边] · before · before（原文先行）', 'E04': '#### E04 · [原文边] · before · before（原文先行）', 'E05': '#### E05 · [补全证据约束] · before · before（条件', 'E06': '#### E06 · [补全证据约束] · not_required（非时序约束', 'E07': '#### E07 · [补全证据约束] · overrides（非时序约束）', 'E08': '#### E08 · [补全证据约束] · modifies（非时序约束）', 'E09': '#### E09 · [补全证据约束] · triggers（非时序约束）'}"
+    },
+    {
+      "id": "S11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S13",
+      "status": "PASS",
+      "detail": "E01 原文边 P21-F013,E02 原文边 P07-F014,E04 原文边 P21-F051（仅命相同参疾病横祸）,E03 原文边 P27-F064（仅孤鸾命想化解）"
+    },
+    {
+      "id": "S14",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S16",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S17",
+      "status": "PASS",
+      "detail": "rows=31 unique=31 bad=[]"
+    },
+    {
+      "id": "S18",
+      "status": "PASS",
+      "detail": "{'已确立': 7, '部分确立': 24}"
+    },
+    {
+      "id": "S19",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S20",
+      "status": "PASS",
+      "detail": "需人工复核措辞"
+    },
+    {
+      "id": "S21",
+      "status": "PASS",
+      "detail": "15 段，未命中=[]"
+    },
+    {
+      "id": "S22",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S23",
+      "status": "PASS",
+      "detail": "missing_docs={} missing_plan=[]"
+    },
+    {
+      "id": "S24",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S25",
+      "status": "PASS",
+      "detail": "checked={'00B': 25, 'INDEX': 30, 'SKILL': 22} bad={}"
+    },
+    {
+      "id": "T01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E01",
+      "status": "PASS",
+      "detail": "通过 13/13，失败 0，题号=13"
+    }
+  ],
+  "residual_risks": [
+    "G-FIX 只修「负例/拒答中保留或提及 L3 候选时 answer 与 tag 双处精确标签」这一条文字纪律，并只以此轮 G2 全新卷 24 题复测；未改任何规则正文、140 原子、示范答案、计数或 R/H 状态。",
+    "旧 F 门禁 flow_f_wiring_check.py 与 F_ACCEPTANCE.json/F_WIRING_REPORT.md 原样保留为历史：其 F04 断言（00D 仅 3 行状态变化）按设计不再适用于本轮之后的 00D，本门禁不宣称旧门禁原样全过、也不重写其验收件。",
+    "E 轮 30/30、xiang_eval_check 29/29、F 轮 G1 23/24、G2 成绩均只证明相应题集与当次答题配置，不等同作者七成或现实准确率。",
+    "L1/L2 是原文口径下的条件候选，不保证现实发生，也不替代医学、法律、投资等专业判断；L3 永不进入主结论。"
+  ]
+}

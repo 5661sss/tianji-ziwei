@@ -1,0 +1,62 @@
+{
+  "schema": "tianji-ziwei-source-audit/1.0",
+  "raw_total": 2220,
+  "raw_original": 2027,
+  "raw_kinds": {
+    "规则": 612,
+    "背景": 132,
+    "案例": 472,
+    "反例": 16,
+    "禁忌": 31,
+    "待核": 65,
+    "定义": 132,
+    "条件规则": 637,
+    "步骤": 77,
+    "口诀": 46
+  },
+  "d_atoms": 140,
+  "d_rules_main": 63,
+  "d_rules_hyp": 16,
+  "by_volume": {
+    "01": {
+      "total": 61,
+      "carrier_candidates": 39
+    },
+    "02": {
+      "total": 94,
+      "carrier_candidates": 51
+    },
+    "03": {
+      "total": 394,
+      "carrier_candidates": 291
+    },
+    "04": {
+      "total": 256,
+      "carrier_candidates": 223
+    },
+    "05": {
+      "total": 460,
+      "carrier_candidates": 411
+    },
+    "06": {
+      "total": 183,
+      "carrier_candidates": 166
+    },
+    "07": {
+      "total": 269,
+      "carrier_candidates": 229
+    },
+    "08": {
+      "total": 164,
+      "carrier_candidates": 145
+    },
+    "09": {
+      "total": 202,
+      "carrier_candidates": 157
+    },
+    "10": {
+      "total": 137,
+      "carrier_candidates": 102
+    }
+  }
+}

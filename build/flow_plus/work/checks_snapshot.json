@@ -1,0 +1,300 @@
+[
+  {
+    "fid": "T1848-F001",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P03 b09",
+    "time": "00:12:52–00:14:25",
+    "entry_line": 41,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 14,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P03.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F002",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P03 b31",
+    "time": "00:48:18–00:50:12",
+    "entry_line": 138,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 39,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P03.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F003",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P09 b11",
+    "time": "00:14:01–00:15:22",
+    "entry_line": 497,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 55,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P09.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F004",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P15 b14",
+    "time": "00:20:57–00:22:05",
+    "entry_line": 945,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 115,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P15.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F005",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P15 b34",
+    "time": "00:47:42–00:49:38",
+    "entry_line": 1003,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 63,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P15.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F006",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P17 b07",
+    "time": "00:09:01–00:10:40",
+    "entry_line": 1065,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 52,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P17.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F007",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P17 b27",
+    "time": "00:39:45–00:41:38",
+    "entry_line": 1130,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 32,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P17.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F008",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P17 b36",
+    "time": "00:52:57–00:54:13",
+    "entry_line": 1163,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 101,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P17.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F009",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P21 b27",
+    "time": "00:36:07–00:37:38",
+    "entry_line": 1402,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 117,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P21.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F010",
+    "passed": true,
+    "hard_evidence_passed": true,
+    "evidence_tier": "T2",
+    "status": "原文",
+    "segment": "P09 b13",
+    "time": "00:16:48–00:18:04",
+    "entry_line": 507,
+    "excerpt_exact": true,
+    "notes_coverage": 1.0,
+    "notes_longest_covered_run": 29,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P09.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage",
+    "notes_full_coverage": true
+  },
+  {
+    "fid": "T1848-F011",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P03 b14",
+    "time": "00:20:27–00:22:43",
+    "entry_line": 65,
+    "excerpt_exact": true,
+    "notes_coverage": 0.1923,
+    "notes_longest_covered_run": 5,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P03.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  },
+  {
+    "fid": "T1848-F012",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P03 b24",
+    "time": "00:36:53–00:38:23",
+    "entry_line": 102,
+    "excerpt_exact": true,
+    "notes_coverage": 0.075,
+    "notes_longest_covered_run": 3,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P03.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  },
+  {
+    "fid": "T1848-F013",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P09 b07",
+    "time": "00:08:34–00:09:58",
+    "entry_line": 479,
+    "excerpt_exact": true,
+    "notes_coverage": 0.7053,
+    "notes_longest_covered_run": 27,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P09.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  },
+  {
+    "fid": "T1848-F014",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P11 b10",
+    "time": "00:13:51–00:15:38",
+    "entry_line": 640,
+    "excerpt_exact": true,
+    "notes_coverage": 0.4839,
+    "notes_longest_covered_run": 30,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P11.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  },
+  {
+    "fid": "T1848-F015",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P11 b30",
+    "time": "00:42:12–00:43:59",
+    "entry_line": 702,
+    "excerpt_exact": true,
+    "notes_coverage": 0.1011,
+    "notes_longest_covered_run": 6,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P11.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  },
+  {
+    "fid": "T1848-F016",
+    "passed": true,
+    "hard_evidence_passed": false,
+    "evidence_tier": "T3",
+    "status": "待核",
+    "segment": "P21 b06",
+    "time": "00:07:19–00:08:38",
+    "entry_line": 1327,
+    "excerpt_exact": true,
+    "notes_coverage": 0.6939,
+    "notes_longest_covered_run": 25,
+    "checked_against": [
+      "entries.jsonl",
+      "final/P21.md"
+    ],
+    "method": "exact substring + ordered normalized direct-quote coverage"
+  }
+]
